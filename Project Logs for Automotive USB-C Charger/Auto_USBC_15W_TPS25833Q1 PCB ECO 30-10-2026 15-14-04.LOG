@@ -1,0 +1,21 @@
+Change Component Footprint: Designator=U2 Old Footprint=FP-RHB0032D-MFG New Footprint=FP-RHB0032D-IPC_B
+Change Component Designator: OldDesignator=   NewDesignator=R_SET1
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Add Pin To Net: Unknown Pin: Pin TP3-1
+Add Pin To Net: Unknown Pin: Pin TP4-1
+Add Pin To Net: Unknown Pin: Pin TP5-1
+Add Pin To Net: Unknown Pin: Pin TP6-1
+Add Pin To Net: Unknown Pin: Pin TP7-1
+Add Pin To Net: Unknown Pin: Pin TP8-1
+Add Class Member: Failed to add class member : Component TP1 Test point
+Add Class Member: Failed to add class member : Component TP2 Test point
+Add Class Member: Failed to add class member : Component TP3 Test point
+Add Class Member: Failed to add class member : Component TP4 Test point
+Add Class Member: Failed to add class member : Component TP5 Test point
+Add Class Member: Failed to add class member : Component TP6 Test point
+Add Class Member: Failed to add class member : Component TP7 Test point
+Add Class Member: Failed to add class member : Component TP8 Test point
+Added Rule: Name=Schematic Supply Nets
+Added Rule: Name=Schematic Supply Nets_1
+Added Rule: Name=Schematic Supply Nets_2
