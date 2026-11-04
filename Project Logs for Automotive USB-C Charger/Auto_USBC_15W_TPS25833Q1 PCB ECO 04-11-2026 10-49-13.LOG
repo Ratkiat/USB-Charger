@@ -1,0 +1,80 @@
+Removed Pin From Net: NetName=PGND Pin=RJ1-1
+Removed Member From Class: ClassName=01_Main_Circuit Member=RJ1
+Added Component: Designator=C_OUT1(FP-CGA5L-0_3-0_1-IPC_B)
+Add component (AddParameter): Name = "Case Code (Imperial)"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case Code (Metric)"; Value = "3216"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Case/Package"; Value = "1206"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Category"; Value = "Ceramic Capacitors"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1Description"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-67697882.pdf?src-supplier=HQonline"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink1URL"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-67697882.pdf?src-supplier=HQonline"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2Description"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-141285200.pdf?src-supplier=Geoflip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink2URL"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-141285200.pdf?src-supplier=Geoflip"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3Description"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-140711510.pdf?src-supplier=Ciiva"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink3URL"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-140711510.pdf?src-supplier=Ciiva"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4Description"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-138749569.pdf?src-supplier=Ciiva"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink4URL"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-138749569.pdf?src-supplier=Ciiva"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5Description"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-128593529.pdf?src-supplier=X-ON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink5URL"; Value = "https://datasheet.octopart.com:443/GRT31CR61E226KE01L-Murata-datasheet-128593529.pdf?src-supplier=X-ON"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6Description"; Value = "http://sigma.octopart.com:80/reach_statement/Murata-company-16.pdf?src-supplier=Compliance+Statements"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "ComponentLink6URL"; Value = "http://sigma.octopart.com:80/reach_statement/Murata-company-16.pdf?src-supplier=Compliance+Statements"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric"; Value = "X5R"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Dielectric Material"; Value = "Ceramic"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Export Control Classification Number (ECCN) Code"; Value = "EAR99"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Harmonized Tariff Schedule (HTS) Code"; Value = "8532.24.00.20"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Height"; Value = "1.6mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Introduction Date"; Value = "2016-01-27"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Length"; Value = "3.2mm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lifecycle Status"; Value = "NRND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Murata"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Lifecycle Status"; Value = "NRND"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer Part Number"; Value = "GRT31CR61E226KE01L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Max Operating Temperature"; Value = "85?C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Min Operating Temperature"; Value = "-55?C"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Mounting Technology"; Value = "Surface Mount"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Number of Terminals"; Value = "2"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Packaging"; Value = "Cut Tape"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Pricing"; Value = "44=1.6387, 100=1.5267 (USD)"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Ratings"; Value = "AEC-Q200"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "REACH SVHC"; Value = "Unaffected"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "RoHS"; Value = "Compliant"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Schedule B"; Value = "8532240020, 8532240020|8532240020|8532240020|8532240020|8532240020"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Stock"; Value = "257"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier"; Value = "Arrow Electronics"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Supplier Part Number"; Value = "GRT31CR61E226KE01L"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Tolerance"; Value = "10%"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = "22?F"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating"; Value = "25V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Voltage Rating (DC)"; Value = "25V"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Width"; Value = "1.6mm"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=PGND Pin=C8-2
+Added Pin To Net: NetName=PGND Pin=C9-2
+Added Pin To Net: NetName=PGND Pin=C10-2
+Added Pin To Net: NetName=PGND Pin=C_BUS1-2
+Added Pin To Net: NetName=VOUT_PRE_SENSE Pin=C_OUT1-1
+Added Pin To Net: NetName=PGND Pin=C_OUT1-2
+Added Pin To Net: NetName=PGND Pin=R4-1
+Added Pin To Net: NetName=PGND Pin=R5-1
+Added Pin To Net: NetName=PGND Pin=R6-1
+Added Pin To Net: NetName=PGND Pin=R7-1
+Added Pin To Net: NetName=PGND Pin=R_NTC1-1
+Add Pin To Net: Unknown Pin: Pin TP1-1
+Add Pin To Net: Unknown Pin: Pin TP2-1
+Add Pin To Net: Unknown Pin: Pin TP3-1
+Add Pin To Net: Unknown Pin: Pin TP4-1
+Add Pin To Net: Unknown Pin: Pin TP5-1
+Add Pin To Net: Unknown Pin: Pin TP6-1
+Add Pin To Net: Unknown Pin: Pin TP7-1
+Add Pin To Net: Unknown Pin: Pin TP8-1
+Added Pin To Net: NetName=PGND Pin=U2-5
+Added Pin To Net: NetName=PGND Pin=U2-16
+Change Net Name : Old Net Name=PGND New Net Name=GND
+Added Member To Class: ClassName=01_Main_Circuit Member=Component C_OUT1 GRT31CR61E226KE01L
+Add Class Member: Failed to add class member : Component TP1 Test point
+Add Class Member: Failed to add class member : Component TP2 Test point
+Add Class Member: Failed to add class member : Component TP3 Test point
+Add Class Member: Failed to add class member : Component TP4 Test point
+Add Class Member: Failed to add class member : Component TP5 Test point
+Add Class Member: Failed to add class member : Component TP6 Test point
+Add Class Member: Failed to add class member : Component TP7 Test point
+Add Class Member: Failed to add class member : Component TP8 Test point
+Added Rule: Name=Schematic Supply Nets_3
