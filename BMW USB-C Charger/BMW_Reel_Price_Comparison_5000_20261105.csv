@@ -1,0 +1,47 @@
+﻿Cost row,Reference,Choice,Model,Qty per PCB,Required for 5000,Old supplier,Old USD per pc,Final supplier,Final USD per pc,Action,Reel SPQ,Price tier,Order pcs,Source,Notes
+10,C1,Mounted,UUD1H470MCL1GS,1,5000,Mouser,0.129,Mouser,0.129,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+11,C1,Alternative,A780EN476M1HLAS050,0,5000,Mouser,0.86,Mouser,0.283,Reduced - full reel,800,800,5600,https://www.mouser.com/en/ProductDetail/KEMET/A780EN476M1HLAS050?qs=8Wlm6%252BaMh8SoOYHlxY3y3Q%3D%3D,
+12,C2,Mounted,GRT31CD71H106KE13K,1,5000,DigiKey,0.29322,DigiKey,0.29322,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+13,C2,Alternative,GCM31CD71H106KE36K,0,5000,Mouser,0.82,Mouser,0.238,Reduced - full reel,6000,6000,6000,https://www.mouser.co.il/en/ProductDetail/Murata-Electronics/GCM31CD71H106KE36K?qs=sGAEpiMZZMsh%252B1woXyUXj%252BjXZ76%252BEMWh92CzfshGbYs%3D,USD price; backorder
+14,"C3, C5, C7, C8",Mounted,CGA3E2X7R1H104M080AA,4,20000,Avnet,0.01132,Avnet,0.01122,Reduced - full reel,4000,4000,20000,https://www.avnet.com/americas/product/tdk/cga3e2x7r1h104m080aa/evolve-5471261/,USD full-reel list price; 20000 required.
+15,"C3, C5, C7, C8",Alternative,GCJ188R71H104KA12D,0,20000,Avnet,0.01909,Mouser,0.019,Reduced - full reel,4000,20000,20000,https://www.mouser.com/en/ProductDetail/Murata-Electronics/GCJ188R71H104KA12D?qs=zThidflJDvYKuGhiQaflUg%3D%3D,
+16,"C4, C6",Mounted,CGA5L1X7R1H106K160AC,2,10000,Mouser,0.328,DigiKey,0.30612,Reduced - full reel,2000,6000,10000,https://www.digikey.com/en/products/detail/tdk/CGA5L1X7R1H106K160AC/9555471,Backorder
+17,"C4, C6",Alternative,GCM31CD71H106KE36K,0,10000,Mouser,0.82,Mouser,0.223,Reduced - full reel,6000,12000,12000,https://www.mouser.co.il/en/ProductDetail/Murata-Electronics/GCM31CD71H106KE36K?qs=sGAEpiMZZMsh%252B1woXyUXj%252BjXZ76%252BEMWh92CzfshGbYs%3D,USD price; backorder
+18,"C9, C10, C_BUS1",Mounted,TMK105 BJ224MVHF,3,15000,Arrow Electronics,0.0169,Arrow Electronics,0.0169,Retained prior estimate,,,,,Higher candidate 0.019 USD from Mouser rejected. Original supplier and estimate retained.
+19,"C9, C10, C_BUS1",Alternative,CGA2B3X7R1E224M050BE,0,15000,Mouser,0.041,Mouser,0.041,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+20,C11,Mounted,GRT155R61E225KE13D,1,5000,Arrow Electronics,0.0322,Arrow Electronics,0.0322,Retained prior estimate,,,,,Higher candidate 0.042 USD from Mouser rejected. Original supplier and estimate retained.
+21,C12,Mounted,TMK105B7104KVHF,1,5000,Newark,0.017,Mouser,0.011,Reduced - full reel,10000,10000,10000,https://www.mouser.com/en/ProductDetail/TAIYO-YUDEN/TMK105B7104KVHF?qs=qPaGMJUC%252BStsVTKcdIM2dQ%3D%3D,Full reel on order
+22,C12,Alternative,CGA2B3X7R1E104K050BB,0,5000,Newark,0.026,Newark,0.02,Reduced - full reel,10000,10000,10000,https://www.newark.com/tdk/cga2b3x7r1e104k050bb/cap-0-1-f-25v-10-x7r-0402/dp/40Y2220,
+23,C13,Mounted,EDH476M050S9HAA,1,5000,Mouser,0.154,Mouser,0.154,Retained prior estimate,,,,,Higher candidate 0.197 USD from Newark rejected. Original supplier and estimate retained.
+24,C14,Mounted,LMK107B7105KAHT,1,5000,Mouser,0.015,Mouser,0.015,Retained - full-reel price unchanged,,,,https://www.mouser.com/en/c/passive-components/capacitors/ceramic-capacitors/mlccs-multilayer-ceramic-capacitors/multilayer-ceramic-capacitors-mlcc-smd-smt/?capacitance=1+uF&case+code+-+in=0603&dielectric=X7R&termination=Standard&voltage+rating+dc=10+VDC,LMK107B7105KAHT at 4000 pcs/reel; USD 0.015.
+25,C14,Alternative,CGA3E2X5R1A105K080AA,0,5000,Arrow Electronics,0.0166,DigiKey,0.0163,Reduced - full reel,4000,8000,8000,https://www.digikey.com/en/products/detail/tdk/CGA3E2X5R1A105K080AA/3954108,
+26,C_OUT1 - C_OUT5,Mounted,GRT31CC71E226ME13K,5,25000,Mouser,0.373,Mouser,0.373,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+27,J2,Mounted,219320-0001,1,5000,Newark,1.27,Mouser,1.26,Reduced - full reel,450,2250,5400,https://www.mouser.com/en/ProductDetail/Molex/219320-0001?qs=rQFj71Wb1eXha8qVBIXu3A%3D%3D,
+28,L1,Mounted,SRP6060FA-100M,1,5000,DigiKey,0.80618,DigiKey,0.80618,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+29,L1,Alternative,XAL6060103MEC,0,5000,Mouser,1.67,Mouser,1.67,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+30,L_EMI1,Mounted,MDMK4040T1R0MFV,1,5000,Arrow Electronics,0.106,Arrow Electronics,0.106,Retained prior estimate,,,,,Higher candidate 0.74 USD from Future Electronics rejected. Original supplier and estimate retained.
+31,L_EMI1,Alternative,XAL4020-102MEC,0,5000,Coilcraft Direct,2.25,Mouser,1.05,Reduced - full reel,1000,1000,5000,https://www.mouser.co.il/en/ProductDetail/Coilcraft/XAL4020-102MEC?qs=zCSbvcPd3pbLq0M7ZKfPRA%3D%3D,USD list; backorder
+32,NTC1,Mounted,NCU18WF104F6SRB,1,5000,Avnet,0.06041,Avnet,0.0592,Reduced - full reel,4000,8000,8000,https://www.avnet.com/americas/manufacturers/m/c/murata/thermistors-ntc-thermistors/,USD price at 8000 pcs; full reel 4000.
+33,P1,TBD,TBD,1,5000,TBD,TBD,TBD,TBD,TBD - supplier quote required,,,,,Specification/model incomplete.
+34,R1,Mounted,AF0603FR-07100KL,1,5000,Newark,0.007,Newark,0.007,Retained prior estimate,,,,,Higher candidate 0.008 USD from Mouser rejected. Original supplier and estimate retained.
+35,R1,Alternative,CRCW0603100KFKEC,0,5000,Future Electronics,0.0018,Future Electronics,0.0018,Retained prior estimate,,,,,Higher candidate 0.006 USD from Mouser rejected. Original supplier and estimate retained.
+36,"R2, R6",Mounted,MCR01SMQPJ000,2,10000,Newark,0.005,Mouser,0.003,Reduced - full reel,10000,10000,10000,https://www.mouser.do/en/ProductDetail/ROHM-Semiconductor/MCR01SMQPJ000?qs=amGC7iS6iy%252BMTmetSEvkRw%3D%3D,USD list
+37,"R2, R6",Alternative,RK73Z1ERTTP,0,10000,Mouser,0.014,Mouser,0.014,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+38,R3,Mounted,AC0402FR-7W20KL,1,5000,DigiKey,0.00741,DigiKey,0.00471,Reduced - full reel,10000,10000,10000,https://www.digikey.com/en/products/detail/yageo/AC0402FR-7W20KL/18103693,
+39,R4,Mounted,AC0402FR-074K99L,1,5000,Mouser,0.006,Mouser,0.002,Reduced - automotive replacement; 4.99k approved by user,10000,10000,10000,https://www.mouser.com/en/ProductDetail/YAGEO/AC0402FR-074K99L?qs=UBLIud9aIG1Qjqd13kcD1Q%3D%3D,"User approved 4.99 kOhm instead of 5.000 kOhm (-0.2%). 0402, +/-1%, 62.5mW, 50V, AEC-Q200. Manufacturer: https://www.yageogroup.com/component-documentation/download/specsheet/AC0402FR-074K99L"
+40,R5,Mounted,ERJ2RKF4992X,1,5000,Mouser,0.009,Mouser,0.004,Reduced - full reel,10000,10000,10000,https://www.mouser.co.il/ProductDetail/Panasonic/ERJ-2RKF4992X?qs=1iN9QGIZ5R%252Bb2pvOGnid7w%3D%3D,USD list
+41,R7,Mounted,CRCW040211K8FKEE,1,5000,DigiKey,0.00402,DigiKey,0.00402,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+42,R_BUS1,Mounted,SG73P2ATTD101J,1,5000,Mouser,0.021,DigiKey,0.01512,Reduced - full reel,5000,5000,5000,https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/SG73P2ATTD101J/10187136,Public list snapshot; reconfirm quotation
+43,R_BUS1,Alternative,CMP0805QJW-101ELF,0,5000,DigiKey,0.02987,DigiKey,0.02987,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+44,R_NTC1,Mounted,RK73H1ETTPD1002F,1,5000,DigiKey,0.00755,DigiKey,0.00433,Reduced - full reel,20000,20000,20000,https://www.digikey.com/en/products/detail/koa-speer-electronics-inc/RK73H1ETTPD1002F/11476559,
+45,R_SENSE1,Mounted,ERJ-8CWFR015V,1,5000,Mouser,0.1,Mouser,0.1,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+46,R_SENSE1,Alternative,PE1206FRM7W0R015L,0,5000,IBS Electronics,0.28905,IBS Electronics,0.10586,Reduced - full reel,4000,8000,8000,https://www.ibselectronics.com/part/yageo/pe1206frm7w0r015l/2056265/,Order multiple 4000; price at 8000; lead time applies
+47,R_SET1,Mounted,CRCW0402301RFKED,1,5000,DigiKey,0.00882,DigiKey,0.00584,Reduced - full reel,10000,10000,10000,https://www.digikey.com/en/products/detail/vishay-dale/CRCW0402301RFKED/1183062,
+48,TVS1,Mounted,PDZ6.2B-AU_R1_000A1,1,5000,DigiKey,0.04057,DigiKey,0.04057,Prior estimate retained - new MPN quote pending,,,,,Panjit MPN changed by user. Prior 0.04057 is not a verified quote for this MPN. TME quote 0.05 rejected as higher; DigiKey 0.02083 at 50000 rejected as unsuitable quantity basis.
+49,TVS1,Alternative,UFZVFHTE-176.2B,0,5000,DigiKey,0.049,DigiKey,0.049,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+50,U1,Mounted,SQ4917CEY-T1_GE3,1,5000,Arrow Electronics,0.5205,Arrow Electronics,0.5205,Retained prior estimate,,,,,Higher candidate 0.551 USD from Mouser rejected. Original supplier and estimate retained.
+51,U2,Mounted,TPS25833QWRHBRQ1,1,5000,Arrow Electronics,2.35,Arrow Electronics,2.136,Reduced - full reel,3000,3000,6000,https://www.arrow.com/en/products/tps25833qwrhbrq1/texas-instruments,USD full-reel price; 6000 order required. Public page shows 3000 stock; remaining lead time requires supplier confirmation.
+52,ZD1,Mounted,MMSZ5246BH RHG,1,5000,DigiKey,0.04134,DigiKey,0.04134,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+53,ZD1,Alternative,MMSZ5246B-HE3_A-08,0,5000,DigiKey,0.078,DigiKey,0.078,Retained prior estimate,,,,,No lower verified full-reel unit price applied.
+54,EMI SHIELD,TBD,TBD,1,5000,TBD,TBD,TBD,TBD,TBD - supplier quote required,,,,,Specification/model incomplete.
+55,PCB1,TBD,TBD,1,5000,TBD,TBD,TBD,TBD,TBD - supplier quote required,,,,,Specification/model incomplete.
