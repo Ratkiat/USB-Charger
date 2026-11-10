@@ -1,0 +1,162 @@
+SILK OUTLINE TRIM v0.3 - 05/11/2026 15:43:53
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Uses current native DRC pairs and their existing rule gaps. No design rule changes.
+Axis-aligned paired outlines >=0.8 mm only; text/arcs/short/unpaired lines are retained for manual review.
+Pair matching is a geometric heuristic: review graphic polarity/pin indicators before Apply.
+Bounded prefix/suffix search per pair; one outline per timer callback. Cancel is handled between callbacks.
+Scope: board-wide reported frame candidates. Select overlay tracks first to restrict the repair.
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (arc/text/unsupported pair): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+BEGIN plan outline 1/33 at 15:43:53
+PLAN 1 L1 layer=33 original=(91.87,72.78)-(98.63,72.78) mm; width=0.2; retained pieces=1
+  KEEP (91.87,72.78)-(97.1694,72.78) mm
+END plan outline 1; native checks=50 at 15:43:53
+BEGIN plan outline 2/33 at 15:43:53
+PLAN 2 L1 layer=33 original=(98.63,66.22)-(98.63,72.78) mm; width=0.2; retained pieces=3
+  KEEP (98.63,66.22)-(98.63,67.3041) mm
+  KEEP (98.63,68.4448)-(98.63,70.9524) mm
+  KEEP (98.63,71.6959)-(98.63,72.3938) mm
+END plan outline 2; native checks=81 at 15:43:54
+BEGIN plan outline 3/33 at 15:43:54
+PLAN 3 ZD1 layer=34 original=(101.65,88.22)-(103.25,88.22) mm; width=0.2; retained pieces=2
+  KEEP (101.65,88.22)-(102.02,88.22) mm
+  KEEP (102.88,88.22)-(103.25,88.22) mm
+END plan outline 3; native checks=22 at 15:43:54
+BEGIN plan outline 4/33 at 15:43:54
+PLAN 4 ZD1 layer=34 original=(101.65,89.78)-(103.25,89.78) mm; width=0.2; retained pieces=2
+  KEEP (101.65,89.78)-(102.02,89.78) mm
+  KEEP (102.88,89.78)-(103.25,89.78) mm
+END plan outline 4; native checks=22 at 15:43:54
+BEGIN plan outline 5/33 at 15:43:54
+PLAN 5 R_SENSE1 layer=34 original=(103.3516,67.0459)-(104.3484,67.0459) mm; width=0.2; retained pieces=1
+  KEEP (103.3956,67.0459)-(104.3044,67.0459) mm
+END plan outline 5; native checks=38 at 15:43:54
+BEGIN plan outline 6/33 at 15:43:55
+PLAN 6 R_SENSE1 layer=34 original=(103.3516,68.7541)-(104.3484,68.7541) mm; width=0.2; retained pieces=1
+  KEEP (103.3956,68.7541)-(104.3044,68.7541) mm
+END plan outline 6; native checks=38 at 15:43:55
+BEGIN plan outline 7/33 at 15:43:55
+PLAN 7 C_BUS1 layer=34 original=(102.827,77.475)-(102.827,78.525) mm; width=0.2; retained pieces=0
+END plan outline 7; native checks=18 at 15:43:55
+BEGIN plan outline 8/33 at 15:43:55
+PLAN 8 C8 layer=34 original=(103.55,70.725)-(105.45,70.725) mm; width=0.2; retained pieces=1
+  KEEP (104.1525,70.725)-(104.8475,70.725) mm
+END plan outline 8; native checks=42 at 15:43:55
+BEGIN plan outline 9/33 at 15:43:55
+PLAN 9 C8 layer=34 original=(103.55,69.275)-(105.45,69.275) mm; width=0.2; retained pieces=1
+  KEEP (104.1525,69.275)-(104.8475,69.275) mm
+END plan outline 9; native checks=42 at 15:43:55
+BEGIN plan outline 10/33 at 15:43:56
+PLAN 10 C7 layer=34 original=(91.2,75.025)-(93.1,75.025) mm; width=0.2; retained pieces=1
+  KEEP (91.8025,75.025)-(92.4975,75.025) mm
+END plan outline 10; native checks=42 at 15:43:56
+BEGIN plan outline 11/33 at 15:43:56
+PLAN 11 C3 layer=34 original=(91.2,73.625)-(93.1,73.625) mm; width=0.2; retained pieces=1
+  KEEP (91.9175,73.625)-(92.3825,73.625) mm
+END plan outline 11; native checks=84 at 15:43:56
+BEGIN plan outline 12/33 at 15:43:56
+PLAN 12 C7 layer=34 original=(91.2,73.575)-(93.1,73.575) mm; width=0.2; retained pieces=1
+  KEEP (91.9175,73.575)-(92.3825,73.575) mm
+END plan outline 12; native checks=84 at 15:43:56
+BEGIN plan outline 13/33 at 15:43:57
+PLAN 13 C6 layer=34 original=(95.4531,68.2031)-(95.4531,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (95.4531,68.2817)-(95.4531,70.2183) mm
+END plan outline 13; native checks=42 at 15:43:57
+BEGIN plan outline 14/33 at 15:43:57
+PLAN 14 C6 layer=34 original=(93.5469,68.2031)-(93.5469,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (93.5469,68.2817)-(93.5469,70.2183) mm
+END plan outline 14; native checks=42 at 15:43:57
+BEGIN plan outline 15/33 at 15:43:57
+PLAN 15 C5 layer=34 original=(96.8,66.775)-(98.7,66.775) mm; width=0.2; retained pieces=1
+  KEEP (97.4025,66.775)-(98.7,66.775) mm
+END plan outline 15; native checks=21 at 15:43:57
+BEGIN plan outline 16/33 at 15:43:57
+PLAN 16 C5 layer=34 original=(96.8,68.225)-(98.7,68.225) mm; width=0.2; retained pieces=1
+  KEEP (97.4025,68.225)-(98.7,68.225) mm
+END plan outline 16; native checks=21 at 15:43:57
+BEGIN plan outline 17/33 at 15:43:58
+PLAN 17 C4 layer=34 original=(92.9531,68.2031)-(92.9531,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (92.9531,68.2817)-(92.9531,70.2183) mm
+END plan outline 17; native checks=42 at 15:43:58
+BEGIN plan outline 18/33 at 15:43:58
+PLAN 18 C4 layer=34 original=(91.0469,68.2031)-(91.0469,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (91.0469,68.2817)-(91.0469,70.2183) mm
+END plan outline 18; native checks=42 at 15:43:58
+BEGIN plan outline 19/33 at 15:43:58
+PLAN 19 C3 layer=34 original=(91.2,72.175)-(93.1,72.175) mm; width=0.2; retained pieces=1
+  KEEP (91.8025,72.175)-(92.4975,72.175) mm
+END plan outline 19; native checks=42 at 15:43:58
+BEGIN plan outline 20/33 at 15:43:58
+PLAN 20 C2 layer=33 original=(99.4531,91.7193)-(101.5469,91.7193) mm; width=0.2; retained pieces=1
+  KEEP (99.5317,91.7193)-(101.4683,91.7193) mm
+END plan outline 20; native checks=42 at 15:43:59
+BEGIN plan outline 21/33 at 15:43:59
+PLAN 21 C2 layer=33 original=(99.4531,89.8131)-(101.5469,89.8131) mm; width=0.2; retained pieces=1
+  KEEP (99.5317,89.8131)-(101.4683,89.8131) mm
+END plan outline 21; native checks=42 at 15:43:59
+BEGIN plan outline 22/33 at 15:43:59
+PLAN 22 C14 layer=34 original=(103.5,65.525)-(105.4,65.525) mm; width=0.2; retained pieces=1
+  KEEP (104.1025,65.525)-(104.7975,65.525) mm
+END plan outline 22; native checks=42 at 15:43:59
+BEGIN plan outline 23/33 at 15:43:59
+PLAN 23 C14 layer=34 original=(103.5,64.075)-(105.4,64.075) mm; width=0.2; retained pieces=1
+  KEEP (104.1025,64.075)-(104.7975,64.075) mm
+END plan outline 23; native checks=42 at 15:43:59
+BEGIN plan outline 24/33 at 15:43:59
+PLAN 24 C_OUT5 layer=33 original=(93.5531,75.4031)-(95.6469,75.4031) mm; width=0.2; retained pieces=1
+  KEEP (93.6317,75.4031)-(95.5683,75.4031) mm
+END plan outline 24; native checks=42 at 15:44:00
+BEGIN plan outline 25/33 at 15:44:00
+PLAN 25 C_OUT5 layer=33 original=(93.5531,73.4969)-(95.6469,73.4969) mm; width=0.2; retained pieces=1
+  KEEP (93.6317,73.4969)-(95.5683,73.4969) mm
+END plan outline 25; native checks=42 at 15:44:00
+BEGIN plan outline 26/33 at 15:44:00
+PLAN 26 C_OUT4 layer=33 original=(93.5531,77.9031)-(95.6469,77.9031) mm; width=0.2; retained pieces=1
+  KEEP (93.6317,77.9031)-(95.5683,77.9031) mm
+END plan outline 26; native checks=42 at 15:44:00
+BEGIN plan outline 27/33 at 15:44:00
+PLAN 27 C_OUT4 layer=33 original=(93.5531,75.9969)-(95.6469,75.9969) mm; width=0.2; retained pieces=1
+  KEEP (93.6317,75.9969)-(95.5683,75.9969) mm
+END plan outline 27; native checks=42 at 15:44:00
+BEGIN plan outline 28/33 at 15:44:01
+PLAN 28 C_OUT3 layer=33 original=(100.8031,68.5531)-(100.8031,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (100.8031,68.6317)-(100.8031,70.6469) mm
+END plan outline 28; native checks=21 at 15:44:01
+BEGIN plan outline 29/33 at 15:44:01
+PLAN 29 C_OUT3 layer=33 original=(98.8969,68.5531)-(98.8969,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (98.8969,68.6317)-(98.8969,70.6469) mm
+END plan outline 29; native checks=21 at 15:44:01
+BEGIN plan outline 30/33 at 15:44:01
+PLAN 30 C_OUT2 layer=33 original=(103.3531,68.5531)-(103.3531,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (103.3531,68.6317)-(103.3531,70.5683) mm
+END plan outline 30; native checks=42 at 15:44:01
+BEGIN plan outline 31/33 at 15:44:01
+PLAN 31 C_OUT2 layer=33 original=(101.4469,68.5531)-(101.4469,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (101.4469,68.6317)-(101.4469,70.5683) mm
+END plan outline 31; native checks=42 at 15:44:01
+BEGIN plan outline 32/33 at 15:44:02
+PLAN 32 C_OUT1 layer=33 original=(105.9031,68.5531)-(105.9031,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (105.9031,68.6317)-(105.9031,70.5683) mm
+END plan outline 32; native checks=42 at 15:44:02
+BEGIN plan outline 33/33 at 15:44:02
+PLAN 33 C_OUT1 layer=33 original=(103.9969,68.5531)-(103.9969,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (103.9969,68.6317)-(103.9969,70.5683) mm
+END plan outline 33; native checks=42 at 15:44:02
+PREVIEW: 33 outlines; 64 native pairs; 13 manual pairs; native checks=1437
+DETACH: board=False; component group=False
+ATTACH: board=True; component group=True
+ATTACH: board=True; component group=True
+ATTACH: board=True; component group=True
+ATTACH: board=True; component group=True
+APPLIED: outlines=33; retained pieces=36; manual DRC pairs=13. Run fresh full-board DRC.

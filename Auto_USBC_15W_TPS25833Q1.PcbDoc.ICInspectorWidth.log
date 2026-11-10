@@ -1,0 +1,71 @@
+IC INSPECTOR v0.7 - FOOTPRINT AND CLEARANCE
+Board: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Component: U2
+Footprint: FP-RHB0032D-IPC_B
+Side: L4_Bottom; rotation: 0 deg
+
+Extra footprint copper #1: Region (0 hole(s)) L4_Bottom
+Pads read on component side: 33
+Supported pad-envelope extent (local X x Y): 5.7582 x 5.7582 mm; not package body size.
+WARNING: additional footprint copper primitives not measured: 1; pad geometry does not describe all footprint copper.
+TIMING pad metadata: 0.107 s
+
+PITCH CANDIDATES (component-local axes)
+  X: 0.5000 mm; repeated 3-pad windows: 12; example 31 -> 30
+  Y: 0.5000 mm; repeated 3-pad windows: 11; example 6 -> 7
+  Row/size tolerance: 0.005 mm. Multiple candidates are kept; no package standard is inferred.
+
+TIMING pitch: 3.097 s
+PAD-TO-PAD COPPER GAP (different assigned nets, component side only)
+  Minimum among exact supported pairs: 0.1731 mm
+  Pair: 8 [NTC_SENSE] <-> 9 [RT_SET]
+  This pair is below the 0.2540 mm reference value.
+  0.2540 mm is a comparison only; active board rules have not been evaluated.
+  Exact pairs: 353; bound pairs: 0; unknown-net pairs excluded: 150; unsupported different-net pairs excluded: 0
+  Touching or overlapping supported shapes report 0; overlap depth is not measured.
+
+TIMING pad gaps: 1.983 s
+PAD DETAILS (mm, positions and angles relative to component origin/rotation)
+Pad | Net | Local X | Local Y | Size X x Y (pad axes) | Angle | Shape | Corner radius | Gap model
+1 | VIN_FILTERED | -2.4131 | -1.7500 | 0.2154 x 0.2154 | 0 | rounded rectangle | 0.0538 | 4
+31 | SW_NODE | -1.2500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+32 | BOOT | -1.7500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+33 | GND | 0.0000 | 0.0000 | 3.2500 x 3.2500 | 0 | rectangle | 0.0000 | 1
+6 | VCC_5V | -2.4006 | 0.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+4 | EN | -2.4006 | -0.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+5 | GND | -2.4006 | 0.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+7 | (unassigned) | -2.4006 | 1.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+8 | NTC_SENSE | -2.4006 | 1.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+2 | VIN_FILTERED | -2.4006 | -1.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+3 | VIN_FILTERED | -2.4006 | -0.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+10 | (unassigned) | -1.2500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+9 | RT_SET | -1.7500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+26 | GND | 1.2500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+25 | GND | 1.7500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+29 | SW_NODE | -0.2500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+30 | SW_NODE | -0.7500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+27 | GND | 0.7500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+28 | SW_NODE | 0.2500 | -2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+23 | (unassigned) | 2.4006 | -1.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+22 | (unassigned) | 2.4006 | -0.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+24 | (unassigned) | 2.4006 | -1.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+15 | BUS_SENSE | 1.2500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+12 | ILIMIT_SET | -0.2500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+11 | IMON_SET | -0.7500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+14 | CSP_SENSE | 0.7500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+13 | USB_VBUS | 0.2500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+19 | USB_CC2 | 2.4006 | 0.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+18 | USB_DP | 2.4006 | 1.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+21 | VCC_5V | 2.4006 | -0.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+20 | USB_CC1 | 2.4006 | 0.2500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+17 | DM_IN | 2.4006 | 1.7500 | 0.9571 x 0.2393 | 0 | rounded rectangle | 0.1196 | 4
+16 | GND | 1.7500 | 2.4006 | 0.2393 x 0.9571 | 0 | rounded rectangle | 0.1196 | 4
+Gap model: 0=excluded, 1=rectangle, 2=round/oblong, 3=lower bound, 4=rounded rectangle with native radius.
+
+ADJUST TRACE WIDTH v0.4 - 2026-11-05 17:38:16
+Created/updated ICI_U2_Width_GND | scope=InNet('GND') And OnLayer('L4_Bottom') And WithinRoom('ICI_U2_WidthArea_GND') | Min/Preferred/Max=0.1600/0.2000/0.2540 mm
+Existing track widths and clearance rules are unchanged. PCB changes remain unsaved.
+VERIFY WIDTH - 2026-11-05 17:38:39
+Expected ICI_U2_Width_GND | priority 1 | scope=InNet('GND') And OnLayer('L4_Bottom') And WithinRoom('ICI_U2_WidthArea_GND')
+Native Min/Preferred/Max: 0.1600/0.2000/0.2540 mm
+VERIFIED on component pad samples. Start routing and choose Preferred or Min width. Samples=6; unmatched/different rule=0

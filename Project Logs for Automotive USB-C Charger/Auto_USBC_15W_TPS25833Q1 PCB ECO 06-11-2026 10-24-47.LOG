@@ -1,0 +1,22 @@
+Change Component Footprint: Designator=NTC1 Old Footprint=FP-NCU18-0_15-MFG New Footprint=FP-NCU18-0_15-IPC_C
+Added Component: Designator=TP1(Test Point V.01 Round)
+Added Component: Designator=TP2(Test Point V.01 Round)
+Added Component: Designator=TP3(Test Point V.01 Round)
+Added Component: Designator=TP4(Test Point V.01 Round)
+Added Component: Designator=TP5(Test Point V.01 Round)
+Added Component: Designator=TP6(Test Point V.01 Round)
+Added Component: Designator=TP7(Test Point V.01 Round)
+Added Pin To Net: NetName=VBAT Pin=TP1-1
+Added Pin To Net: NetName=VIN_FILTERED Pin=TP2-1
+Added Pin To Net: NetName=VOUT_PRE_SENSE Pin=TP3-1
+Added Pin To Net: NetName=USB_VBUS Pin=TP4-1
+Added Pin To Net: NetName=VCC_5V Pin=TP5-1
+Added Pin To Net: NetName=EN Pin=TP6-1
+Added Pin To Net: NetName=GND Pin=TP7-1
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP1 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP2 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP3 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP4 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP5 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP6 Test point
+Added Member To Class: ClassName=01_Main_Circuit Member=Component TP7 Test point

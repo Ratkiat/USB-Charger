@@ -1,0 +1,133 @@
+SOLDER MASK SLIVER REPAIR v0.1
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Uses active native sliver rules. Set the board rule and run fresh DRC first. Expansion floor: 0 mm.
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0033: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0065: Via / Via: [Top Solder] Mask Sliver [0.168mm] / [Bottom Solder] Mask Sliver [0.168mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0032: Via / Via: [Top Solder] Mask Sliver [0.197mm] / [Bottom Solder] Mask Sliver [0.197mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0040: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0036: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0060: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0123: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0055: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0101: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0108: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0070: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0037: Via / Via: [Top Solder] Mask Sliver [0.222mm] / [Bottom Solder] Mask Sliver [0.222mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0124: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0105: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0045: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0039: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0035: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0041: Via / Via: [Top Solder] Mask Sliver [0.168mm] / [Bottom Solder] Mask Sliver [0.168mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0106: Via / Via: [Top Solder] Mask Sliver [0.197mm] / [Bottom Solder] Mask Sliver [0.197mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0047: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0113: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0119: Via / Via: [Top Solder] Mask Sliver [0.222mm] / [Bottom Solder] Mask Sliver [0.222mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0052: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0044: Via / Via: [Top Solder] Mask Sliver [0.216mm] / [Bottom Solder] Mask Sliver [0.216mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0111: Pad / Pad: [Bottom Solder] Mask Sliver [0.173mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0067: Pad / Pad: [Bottom Solder] Mask Sliver [0.173mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0030: Pad / Pad: [Bottom Solder] Mask Sliver [0.173mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0104: Pad / Pad: [Bottom Solder] Mask Sliver [0.246mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0112: Via / Pad: [Top Solder] Mask Sliver [0.195mm]
+DRC RULE: MinimumSolderMaskSliver - Minimum Solder Mask Sliver = 0.16mm
+DRC PAIR: 0125: Via / Pad: [Top Solder] Mask Sliver [0.195mm]
+ORIGINAL: U2-8 at 96.59945, 75.25 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: U2-9 at 97.25, 75.90055 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: U2-25 at 100.75, 71.09945 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: U2-24 at 101.40055, 71.75 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: U2-17 at 101.40055, 75.25 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: U2-16 at 100.75, 75.90055 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: NTC1-1 at 105.82608, 73.65 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: NTC1-2 at 104.67392, 73.65 mm; effective_mm=0; cache_value=0; cache_state=2
+ORIGINAL: C_OUT3-2 at 99.85, 71.325 mm; effective_mm=0; cache_value=0; cache_state=2
+STAGE: check pair 1, pass 1
+STAGE: check pair 2, pass 1
+STAGE: check pair 3, pass 1
+STAGE: check pair 4, pass 1
+STAGE: check pair 5, pass 1
+STAGE: check pair 6, pass 1
+STAGE: check pair 7, pass 1
+STAGE: check pair 8, pass 1
+STAGE: check pair 9, pass 1
+STAGE: check pair 10, pass 1
+STAGE: check pair 11, pass 1
+STAGE: check pair 12, pass 1
+STAGE: check pair 13, pass 1
+STAGE: check pair 14, pass 1
+STAGE: check pair 15, pass 1
+STAGE: check pair 16, pass 1
+STAGE: check pair 17, pass 1
+STAGE: check pair 18, pass 1
+STAGE: check pair 19, pass 1
+STAGE: check pair 20, pass 1
+STAGE: check pair 21, pass 1
+STAGE: check pair 22, pass 1
+STAGE: check pair 23, pass 1
+STAGE: check pair 24, pass 1
+STAGE: check pair 25, pass 1
+STAGE: check pair 26, pass 1
+STAGE: check pair 27, pass 1
+STAGE: check pair 28, pass 1
+STAGE: check pair 29, pass 1
+STAGE: check pair 30, pass 1
+STAGE: check pair 1, pass 2
+STAGE: check pair 2, pass 2
+STAGE: check pair 3, pass 2
+STAGE: check pair 4, pass 2
+STAGE: check pair 5, pass 2
+STAGE: check pair 6, pass 2
+STAGE: check pair 7, pass 2
+STAGE: check pair 8, pass 2
+STAGE: check pair 9, pass 2
+STAGE: check pair 10, pass 2
+STAGE: check pair 11, pass 2
+STAGE: check pair 12, pass 2
+STAGE: check pair 13, pass 2
+STAGE: check pair 14, pass 2
+STAGE: check pair 15, pass 2
+STAGE: check pair 16, pass 2
+STAGE: check pair 17, pass 2
+STAGE: check pair 18, pass 2
+STAGE: check pair 19, pass 2
+STAGE: check pair 20, pass 2
+STAGE: check pair 21, pass 2
+STAGE: check pair 22, pass 2
+STAGE: check pair 23, pass 2
+STAGE: check pair 24, pass 2
+STAGE: check pair 25, pass 2
+STAGE: check pair 26, pass 2
+STAGE: check pair 27, pass 2
+STAGE: check pair 28, pass 2
+STAGE: check pair 29, pass 2
+STAGE: check pair 30, pass 2
+RESULT: changed pads=0; recorded pairs still failing/requiring review=0

@@ -1,0 +1,90 @@
+SILK OUTLINE TRIM v0.1 - 05/11/2026 15:28:51
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Uses current native DRC pairs and their existing rule gaps. No design rule changes.
+Axis-aligned paired outlines >=0.8 mm only; text/arcs/short/unpaired lines are retained for manual review.
+Pair matching is a geometric heuristic: review graphic polarity/pin indicators before Apply.
+Scope: board-wide reported frame candidates. Select overlay tracks first to restrict the repair.
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.198mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.113mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (short/unpaired/non-axis outline): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+MANUAL (arc/text/unsupported pair): [Bottom Overlay] to [Bottom Solder] clearance [0.121mm]
+PLAN 1 L1 layer=33 original=(91.87,72.78)-(98.63,72.78) mm; width=0.2; retained pieces=1
+  KEEP (91.87,72.78)-(97.1711,72.78) mm
+PLAN 2 L1 layer=33 original=(98.63,66.22)-(98.63,72.78) mm; width=0.2; retained pieces=3
+  KEEP (98.63,66.22)-(98.63,67.3091) mm
+  KEEP (98.63,68.443)-(98.63,70.9542) mm
+  KEEP (98.63,71.6909)-(98.63,72.3956) mm
+PLAN 3 ZD1 layer=34 original=(101.65,88.22)-(103.25,88.22) mm; width=0.2; retained pieces=2
+  KEEP (101.65,88.22)-(102.025,88.22) mm
+  KEEP (102.875,88.22)-(103.25,88.22) mm
+PLAN 4 ZD1 layer=34 original=(101.65,89.78)-(103.25,89.78) mm; width=0.2; retained pieces=2
+  KEEP (101.65,89.78)-(102.025,89.78) mm
+  KEEP (102.875,89.78)-(103.25,89.78) mm
+PLAN 5 R_SENSE1 layer=34 original=(103.3516,67.0459)-(104.3484,67.0459) mm; width=0.2; retained pieces=1
+  KEEP (103.3906,67.0459)-(104.3094,67.0459) mm
+PLAN 6 R_SENSE1 layer=34 original=(103.3516,68.7541)-(104.3484,68.7541) mm; width=0.2; retained pieces=1
+  KEEP (103.3906,68.7541)-(104.3094,68.7541) mm
+PLAN 7 C_BUS1 layer=34 original=(102.827,77.475)-(102.827,78.525) mm; width=0.2; retained pieces=0
+PLAN 8 C8 layer=34 original=(103.55,70.725)-(105.45,70.725) mm; width=0.2; retained pieces=1
+  KEEP (104.1512,70.725)-(104.8488,70.725) mm
+PLAN 9 C8 layer=34 original=(103.55,69.275)-(105.45,69.275) mm; width=0.2; retained pieces=1
+  KEEP (104.1512,69.275)-(104.8488,69.275) mm
+PLAN 10 C7 layer=34 original=(91.2,75.025)-(93.1,75.025) mm; width=0.2; retained pieces=1
+  KEEP (91.8012,75.025)-(92.4988,75.025) mm
+PLAN 11 C3 layer=34 original=(91.2,73.625)-(93.1,73.625) mm; width=0.2; retained pieces=1
+  KEEP (91.9125,73.625)-(92.3875,73.625) mm
+PLAN 12 C7 layer=34 original=(91.2,73.575)-(93.1,73.575) mm; width=0.2; retained pieces=1
+  KEEP (91.9125,73.575)-(92.3875,73.575) mm
+PLAN 13 C6 layer=34 original=(95.4531,68.2031)-(95.4531,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (95.4531,68.2767)-(95.4531,70.2233) mm
+PLAN 14 C6 layer=34 original=(93.5469,68.2031)-(93.5469,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (93.5469,68.2767)-(93.5469,70.2233) mm
+PLAN 15 C5 layer=34 original=(96.8,66.775)-(98.7,66.775) mm; width=0.2; retained pieces=1
+  KEEP (97.4012,66.775)-(98.7,66.775) mm
+PLAN 16 C5 layer=34 original=(96.8,68.225)-(98.7,68.225) mm; width=0.2; retained pieces=1
+  KEEP (97.4012,68.225)-(98.7,68.225) mm
+PLAN 17 C4 layer=34 original=(92.9531,68.2031)-(92.9531,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (92.9531,68.2767)-(92.9531,70.2233) mm
+PLAN 18 C4 layer=34 original=(91.0469,68.2031)-(91.0469,70.2969) mm; width=0.2; retained pieces=1
+  KEEP (91.0469,68.2767)-(91.0469,70.2233) mm
+PLAN 19 C3 layer=34 original=(91.2,72.175)-(93.1,72.175) mm; width=0.2; retained pieces=1
+  KEEP (91.8012,72.175)-(92.4988,72.175) mm
+PLAN 20 C2 layer=33 original=(99.4531,91.7193)-(101.5469,91.7193) mm; width=0.2; retained pieces=1
+  KEEP (99.5267,91.7193)-(101.4733,91.7193) mm
+PLAN 21 C2 layer=33 original=(99.4531,89.8131)-(101.5469,89.8131) mm; width=0.2; retained pieces=1
+  KEEP (99.5267,89.8131)-(101.4733,89.8131) mm
+PLAN 22 C14 layer=34 original=(103.5,65.525)-(105.4,65.525) mm; width=0.2; retained pieces=1
+  KEEP (104.1012,65.525)-(104.7988,65.525) mm
+PLAN 23 C14 layer=34 original=(103.5,64.075)-(105.4,64.075) mm; width=0.2; retained pieces=1
+  KEEP (104.1012,64.075)-(104.7988,64.075) mm
+PLAN 24 C_OUT5 layer=33 original=(93.5531,75.4031)-(95.6469,75.4031) mm; width=0.2; retained pieces=1
+  KEEP (93.6267,75.4031)-(95.5733,75.4031) mm
+PLAN 25 C_OUT5 layer=33 original=(93.5531,73.4969)-(95.6469,73.4969) mm; width=0.2; retained pieces=1
+  KEEP (93.6267,73.4969)-(95.5733,73.4969) mm
+PLAN 26 C_OUT4 layer=33 original=(93.5531,77.9031)-(95.6469,77.9031) mm; width=0.2; retained pieces=1
+  KEEP (93.6267,77.9031)-(95.5733,77.9031) mm
+PLAN 27 C_OUT4 layer=33 original=(93.5531,75.9969)-(95.6469,75.9969) mm; width=0.2; retained pieces=1
+  KEEP (93.6267,75.9969)-(95.5733,75.9969) mm
+PLAN 28 C_OUT3 layer=33 original=(100.8031,68.5531)-(100.8031,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (100.8031,68.6267)-(100.8031,70.6469) mm
+PLAN 29 C_OUT3 layer=33 original=(98.8969,68.5531)-(98.8969,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (98.8969,68.6267)-(98.8969,70.6469) mm
+PLAN 30 C_OUT2 layer=33 original=(103.3531,68.5531)-(103.3531,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (103.3531,68.6267)-(103.3531,70.5733) mm
+PLAN 31 C_OUT2 layer=33 original=(101.4469,68.5531)-(101.4469,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (101.4469,68.6267)-(101.4469,70.5733) mm
+PLAN 32 C_OUT1 layer=33 original=(105.9031,68.5531)-(105.9031,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (105.9031,68.6267)-(105.9031,70.5733) mm
+PLAN 33 C_OUT1 layer=33 original=(103.9969,68.5531)-(103.9969,70.6469) mm; width=0.2; retained pieces=1
+  KEEP (103.9969,68.6267)-(103.9969,70.5733) mm
+PREVIEW: 33 outlines; 64 native pairs; 13 manual pairs.
+CANCELLED: original PCB geometry unchanged.

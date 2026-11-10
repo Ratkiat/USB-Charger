@@ -1,0 +1,16 @@
+SET BOARD SLIVER - 2026-11-05 14:36:23
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Profile: JLCPCB FR-4, 1 oz, all mask colors - 0.16 mm
+Rule: MinimumSolderMaskSliver; old minimum=0.254 mm; requested=0.16 mm
+RESULT: global minimum=0.16 mm; rule=MinimumSolderMaskSliver; priority=1; scope1=All; scope2=All
+No mask openings changed. PCB remains open and unsaved. Run a fresh full-board DRC.
+CURRENT SOLDER MASK SLIVER RULES
+  MinimumSolderMaskSliver | min=0.16 mm | priority=1 | enabled=True | DRC=True | scope1=All | scope2=All
+SET BOARD SLIVER - 2026-11-05 14:36:36
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Profile: JLCPCB FR-4, 1 oz, all mask colors - 0.16 mm
+Rule: MinimumSolderMaskSliver; old minimum=0.16 mm; requested=0.16 mm
+RESULT: global minimum=0.16 mm; rule=MinimumSolderMaskSliver; priority=1; scope1=All; scope2=All
+No mask openings changed. PCB remains open and unsaved. Run a fresh full-board DRC.
+CURRENT SOLDER MASK SLIVER RULES
+  MinimumSolderMaskSliver | min=0.16 mm | priority=1 | enabled=True | DRC=True | scope1=All | scope2=All

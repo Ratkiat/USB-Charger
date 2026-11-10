@@ -1,0 +1,12 @@
+SET SILK TO SOLDER MASK - 2026-11-05 15:25:18
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Requested gap to mask openings: 0.2 mm
+Reference: JLCPCB pad-to-silkscreen minimum is 0.15 mm; mask-opening checking uses a different boundary.
+The 0.20 mm default is our margin choice, not a whole-board fabrication approval.
+Rule: SilkToSolderMaskClearance; old gap=0.2 mm; old exposed-copper mode=False
+Original scope1=All; scope2=All
+RESULT: rule=SilkToSolderMaskClearance; clearance=0.2 mm; mode=Solder mask openings; scope1=All; scope2=All; priority=1
+Existing scoped exceptions are retained. No silkscreen, pad, mask, paste or copper geometry changed.
+Run full DRC next. Move/trim remaining silkscreen objects; this action does not repair geometry.
+CURRENT SILK TO SOLDER MASK RULES
+  SilkToSolderMaskClearance | gap=0.2 mm | mode=Solder mask openings | priority=1 | enabled=True | DRC=True | scope1=All | scope2=All

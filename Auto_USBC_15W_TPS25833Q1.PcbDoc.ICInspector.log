@@ -1,0 +1,68 @@
+IC INSPECTOR v0.7 - FOOTPRINT AND CLEARANCE
+Board: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Component: J2
+Footprint: 2193200001
+Side: L1_Top; rotation: 0 deg
+
+Pads read on component side: 22
+Supported pad-envelope extent (local X x Y): 5.8000 x 2.5200 mm; not package body size.
+NOTE: pads excluded from gap/envelope geometry: 6 (unsupported/custom stack, drilled pad or invalid size). Their positions remain listed.
+TIMING pad metadata: 0.060 s
+
+PITCH CANDIDATES (component-local axes)
+  X: 0.5000 mm; repeated 3-pad windows: 8; example B9 -> B8
+  Row/size tolerance: 0.005 mm. Multiple candidates are kept; no package standard is inferred.
+
+TIMING pitch: 1.493 s
+PAD-TO-PAD COPPER GAP (different assigned nets, component side only)
+  Minimum among exact supported pairs: 0.2000 mm
+  Pair: B6 [USB_DP] <-> B7 [DM_IN]
+  This pair is below the 0.2540 mm reference value.
+  0.2540 mm is a comparison only; active board rules have not been evaluated.
+  Exact pairs: 77; bound pairs: 0; unknown-net pairs excluded: 78; unsupported different-net pairs excluded: 40
+  Touching or overlapping supported shapes report 0; overlap depth is not measured.
+
+TIMING pad gaps: 0.542 s
+PAD DETAILS (mm, positions and angles relative to component origin/rotation)
+Pad | Net | Local X | Local Y | Size X x Y (pad axes) | Angle | Shape | Corner radius | Gap model
+MH6 | GND | -2.4000 | -2.1500 | 1.1000 x 1.1000 | 0 | rounded rectangle | 0.2750 | 0
+B12 | GND | -2.7500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B9 | USB_VBUS | -1.2500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+MH1 | (unassigned) | -3.7500 | 0.0000 | 0.3000 x 0.3000 | 0 | rounded rectangle | 0.0750 | 0
+A1 | GND | -2.7500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+A4 | USB_VBUS | -1.2500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+MH3 | GND | -2.4000 | 2.1500 | 1.1000 x 1.1000 | 0 | rounded rectangle | 0.2750 | 0
+B6 | USB_DP | 0.2500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B5 | USB_CC2 | 0.7500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B8 | (unassigned) | -0.7500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B7 | DM_IN | -0.2500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B4 | USB_VBUS | 1.2500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+MH5 | GND | 2.4000 | -2.1500 | 1.1000 x 1.1000 | 0 | rounded rectangle | 0.2750 | 0
+A7 | DM_IN | 0.2500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+A8 | (unassigned) | 0.7500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+A5 | USB_CC1 | -0.7500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+A6 | USB_DP | -0.2500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+B1 | GND | 2.7500 | -0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+MH2 | (unassigned) | 3.7500 | 0.0000 | 0.5850 x 0.5850 | 0 | rounded rectangle | 0.1463 | 0
+A9 | USB_VBUS | 1.2500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+A12 | GND | 2.7500 | 0.8350 | 0.8500 x 0.3000 | 90 | rounded rectangle | 0.0750 | 4
+MH4 | GND | 2.4000 | 2.1500 | 1.1000 x 1.1000 | 0 | rounded rectangle | 0.2750 | 0
+Gap model: 0=excluded, 1=rectangle, 2=round/oblong, 3=lower bound, 4=rounded rectangle with native radius.
+
+Apply for J2: gap=0.1800 mm; room margin=0.5000 mm; profile=JLCPCB FR-4, 1 oz outer copper
+No matching managed fanout room found for J2.
+Created/updated clearance 0.1800 mm for J2 on L1_Top.
+Rule creation is complete. Native dominance is checked separately below.
+  ICI_J2_FanoutArea | priority 1 | scope1=False | scope2=False
+  ICI_J2_Fanout | priority 2 | scope1=(IsTrack Or IsArc) And WithinRoom('ICI_J2_FanoutArea') And OnLayer('L1_Top') | scope2=(IsTrack Or IsArc) And WithinRoom('ICI_J2_FanoutArea') And OnLayer('L1_Top')
+  ICI_J2_Copper | priority 1 | scope1=InComponent('J2') And OnLayer('L1_Top') And (Not IsVia) | scope2=Not IsVia
+Changes remain open and unsaved. Repour polygons, then run Tools > Design Rule Check.
+TIMING rule update: 0.064 s
+VERIFY RULE USE - 2026-11-05 17:30:33
+Expected: ICI_J2_Copper | priority 1 | scope1=InComponent('J2') And OnLayer('L1_Top') And (Not IsVia) | scope2=Not IsVia
+Actual component layer name: L1_Top
+Native check of 117 assigned different-net pad pairs: 0 violate the IC rule; 0 use another/no dominant rule.
+Scope misses: 0; catch-all rule wins: 0.
+TIMING native verification (117 pairs): 0.165 s
+VERIFIED: IC rule is used and passes all inspected assigned pad pairs. Repour and run full DRC.
+This pad-pair sample excludes unassigned nets, extra copper, routing, mask and hole rules; run full DRC.

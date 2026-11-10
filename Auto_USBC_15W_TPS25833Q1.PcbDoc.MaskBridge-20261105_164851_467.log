@@ -1,0 +1,56 @@
+DIRECT MASK BRIDGE AUDIT v0.1 - 05/11/2026 16:48:51
+PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+Component: J2; footprint: 2193200001
+Side: Top Layer. Standard pad-expansion model; all nets, including unassigned/same-net pads.
+MANUAL PAD MH6: multilayer pad; unchanged.
+PAD B12: copper=0.85x0.3 mm; expansion=0.042 mm/side; mask envelope=0.934x0.384 mm
+PAD B9: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+MANUAL PAD MH1: multilayer pad; unchanged.
+PAD A1: copper=0.85x0.3 mm; expansion=0.042 mm/side; mask envelope=0.934x0.384 mm
+PAD A4: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+MANUAL PAD MH3: multilayer pad; unchanged.
+PAD B6: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD B5: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD B8: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD B7: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD B4: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+MANUAL PAD MH5: multilayer pad; unchanged.
+PAD A7: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD A8: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD A5: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD A6: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD B1: copper=0.85x0.3 mm; expansion=0.042 mm/side; mask envelope=0.934x0.384 mm
+MANUAL PAD MH2: multilayer pad; unchanged.
+PAD A9: copper=0.85x0.3 mm; expansion=0.1016 mm/side; mask envelope=1.0532x0.5032 mm
+PAD A12: copper=0.85x0.3 mm; expansion=0.042 mm/side; mask envelope=0.934x0.384 mm
+MANUAL PAD MH4: multilayer pad; unchanged.
+No native ActualCheck calls, DRC marker changes, copper, paste or rule edits.
+
+REQUIRED BRIDGE: 0.16 mm; seek 0.01 mm headroom where space allows.
+OVERLAP B9 <-> B8: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP A4 <-> A5: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP B6 <-> B5: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP B6 <-> B7: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP B5 <-> B4: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP B8 <-> B7: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP A7 <-> A8: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP A7 <-> A6: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP A8 <-> A9: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+OVERLAP A5 <-> A6: copper gap=0.2; opening gap=-0.0032 -> 0.17 mm (PASS ROW TARGET)
+CHANGE pad B9: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A4: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad B6: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad B5: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad B8: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad B7: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad B4: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A7: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A8: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A5: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A6: expansion 0.1016 -> 0.015 mm/side
+CHANGE pad A9: expansion 0.1016 -> 0.015 mm/side
+SUMMARY: supported pads=16; row pairs=64; failing row pairs before/after=10/0; changed pads=12
+MANUAL REVIEW: off-axis bounds=0; excluded pads=6; extra mask primitives=0. These are not included in a row-pair pass.
+Review the actual solder-mask Gerber and run full DRC after Apply. No full-footprint/manufacturing approval is inferred.
+APPLY - 05/11/2026 16:48:57
+APPLIED: changed pads=12; row failures after=0; off-axis/manual items retained. Copper, paste, tenting and design rules unchanged.

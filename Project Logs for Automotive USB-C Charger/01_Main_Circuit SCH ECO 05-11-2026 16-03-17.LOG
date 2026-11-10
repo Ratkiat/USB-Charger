@@ -1,0 +1,6 @@
+Remove Pin=TP1-1 From Net=VBAT
+Remove Pin=TP2-1 From Net=VIN_FILTERED
+Remove Pin=TP4-1 From Net=USB_VBUS
+Remove Pin=TP5-1 From Net=VCC_5V
+Remove Pin=TP6-1 From Net=EN
+Change Component Footprint: Designator=NTC1 Old Footprint=FP-NCU18-0_15-MFG New Footprint=FP-NCU18-0_15-IPC_C
