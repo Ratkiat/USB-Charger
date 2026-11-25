@@ -1,0 +1,44 @@
+15:21:27.708 BoardDimensions diagnostic v2; PCB: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\USB Charger - TI\Auto_USBC_15W_TPS25833Q1.PcbDoc
+15:21:27.709 BEGIN PCBServer.PreProcess
+15:21:27.710 BEGIN Board.GetState_MasterStack
+15:21:27.711 BEGIN Master.FindLayerByKind(mlDimensions)
+15:21:27.712 BEGIN LayerObj.MechanicalLayerEnabled
+15:21:27.713 BEGIN LayerObj.DisplayInSingleLayerMode
+15:21:27.723 BEGIN Board.SetState_LayerIsDisplayed(LayerObj.V7_LayerID.Id, True)
+15:21:27.724 BEGIN LayerObj.SetState_LayerName
+15:21:27.724 BEGIN LayerObj.SetState_Kind(mlDimensions)
+15:21:27.725 BEGIN Width: PCBObjectFactory(eDimensionObject, eOriginalDimension)
+15:21:27.726 BEGIN Width: DimObj.SetState_V7Layer(LayerObj.V7_LayerID.Id)
+15:21:27.727 BEGIN Width: DimObj.X
+15:21:27.727 BEGIN Width: DimObj.Y
+15:21:27.729 BEGIN Width: DimObj.X1Location
+15:21:27.729 BEGIN Width: DimObj.Y1Location
+15:21:27.730 BEGIN Width: DimObj.Size
+15:21:27.731 BEGIN Width: DimObj.LineWidth
+15:21:27.731 BEGIN Width: DimObj.UseTTFonts
+15:21:27.732 BEGIN Width: DimObj.TextHeight
+15:21:27.732 BEGIN Width: DimObj.TextLineWidth
+15:21:27.734 BEGIN Width: DimObj.TextDimensionUnit
+15:21:27.734 BEGIN Width: DimObj.TextPrecision
+15:21:27.735 BEGIN Width: DimObj.SetState_XSizeYSize
+15:21:27.736 BEGIN Height: PCBObjectFactory(eDimensionObject, eOriginalDimension)
+15:21:27.736 BEGIN Height: DimObj.SetState_V7Layer(LayerObj.V7_LayerID.Id)
+15:21:27.738 BEGIN Height: DimObj.X
+15:21:27.739 BEGIN Height: DimObj.Y
+15:21:27.739 BEGIN Height: DimObj.X1Location
+15:21:27.740 BEGIN Height: DimObj.Y1Location
+15:21:27.741 BEGIN Height: DimObj.Size
+15:21:27.741 BEGIN Height: DimObj.LineWidth
+15:21:27.742 BEGIN Height: DimObj.UseTTFonts
+15:21:27.742 BEGIN Height: DimObj.TextHeight
+15:21:27.744 BEGIN Height: DimObj.TextLineWidth
+15:21:27.744 BEGIN Height: DimObj.TextDimensionUnit
+15:21:27.745 BEGIN Height: DimObj.TextPrecision
+15:21:27.746 BEGIN Height: DimObj.SetState_XSizeYSize
+15:21:27.746 BEGIN Width: Board.AddPCBObject
+15:21:27.758 BEGIN Width: PCBServer.SendMessageToRobots
+15:21:27.759 BEGIN Height: Board.AddPCBObject
+15:21:27.760 BEGIN Height: PCBServer.SendMessageToRobots
+15:21:27.760 CLEANUP PCBServer.PostProcess
+15:21:27.857 BEGIN Board.ViewManager_FullUpdate
+15:21:27.861 DONE
