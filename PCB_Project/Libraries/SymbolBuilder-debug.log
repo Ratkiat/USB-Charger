@@ -1,0 +1,66 @@
+Symbol Builder - 26/11/2026 15:42:10
+BEFORE
+Symbol: APK43070QDKZW-13-FA01
+Design Item ID: APK43070QDKZW-13-FA01
+Comment: APK43070QDKZW-13-FA01
+Footprint: APK43070QDKZW13FA01
+Current: 1  UseComponentLibrary: 0
+Integrated: 0  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2),(3:3),(4:4),(5:5),(6:6),(18:18),(17:17),(16:16),(15:15),(14:14),(13:13),(24:24),(23:23),(25:25),(22:22),(21:21),(20:20),(19:19),(7:7),(8:8),(9:9),(10:10),(11:11),(12:12)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: APK43070QDKZW13FA01
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+
+Model count: 1
+Operation: Generate NEW symbol with pins and body
+Stage: fit pin names
+AFTER
+Symbol: APK43070QDKZW-13-FA01_2
+Design Item ID: APK43070QDKZW-13-FA01
+Comment: APK43070QDKZW-13-FA01
+Footprint: APK43070QDKZW13FA01
+Current: 1  UseComponentLibrary: 0
+Integrated: 0  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(21:21),(20:20),(2:2),(3:3),(4:4),(5:5),(7:7),(8:8),(9:9),(10:10),(11:11),(6:6),(18:18),(17:17),(16:16),(15:15),(19:19),(24:24),(23:23),(12:12),(13:13),(14:14),(22:22),(25:25)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: APK43070QDKZW13FA01
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+
+Model count: 1
+ORIGINAL AFTER
+Symbol: APK43070QDKZW-13-FA01
+Design Item ID: APK43070QDKZW-13-FA01
+Comment: APK43070QDKZW-13-FA01
+Footprint: APK43070QDKZW13FA01
+Current: 1  UseComponentLibrary: 0
+Integrated: 0  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2),(3:3),(4:4),(5:5),(6:6),(18:18),(17:17),(16:16),(15:15),(14:14),(13:13),(24:24),(23:23),(25:25),(22:22),(21:21),(20:20),(19:19),(7:7),(8:8),(9:9),(10:10),(11:11),(12:12)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: APK43070QDKZW13FA01
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+
+Model count: 1

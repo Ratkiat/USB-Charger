@@ -1,0 +1,37 @@
+LOCAL COMPONENT EXPORT v0.5
+START: 2026-11-26 13:34:49.287
+13:34:49.287 ENTRY: Run Script wrapper reached; before export function
+13:34:49.288 ENTRY: export function body reached
+13:34:49.288 PREFLIGHT: check PCBServer and Client
+13:34:49.288 PREFLIGHT: GetWorkspace
+13:34:49.288 PREFLIGHT: focused document
+13:34:49.288 PREFLIGHT: focused document path
+13:34:49.288 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+13:34:49.288 PREFLIGHT: read active schematic
+13:34:49.290 PREFLIGHT: read source view
+13:34:49.290 PREFLIGHT: find owning project
+13:34:49.291 PREFLIGHT: project and export controls ready
+13:34:49.291 PREFLIGHT: initialize selection
+13:34:49.291 STAGE: choose export options
+13:34:51.107 STAGE: plan selected symbols
+13:34:51.112 SYMBOL PLAN ENTRY: B?; APK43070QDKZW-13-FA01
+13:34:51.134 SYMBOL PLAN: 1 selected; 1 library entries
+13:34:51.134 STAGE: read selected footprint sources
+13:34:51.135 STAGE: resolve all schematic footprint choices
+13:34:51.139 RESOLVE FOOTPRINT CHOICE: B? -> APK43070QDKZW13FA01
+13:34:51.140 Donor: B?
+Source: APK43070QDKZW-13-FA01.SchLib
+Data-file lookup: 
+
+13:35:04.960 EXPORT PLAN:
+Selection: Sheet2.SchDoc
+Source: selected schematic footprint choices; no PCB required.
+
+ADD  APK43070QDKZW13FA01  <- B? (schematic choice)
+All existing schematic footprint choices are included; the active choice is kept.
+
+Symbols -> ProjectSymbols.SchLib:
+APK43070QDKZW-13-FA01
+
+Same-name symbols reuse the first selected instance; conflicting data stops export.
+

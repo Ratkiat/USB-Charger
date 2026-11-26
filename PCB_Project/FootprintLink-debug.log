@@ -1,0 +1,6 @@
+13:34:51.136 Footprint Link v0.21 - ZIP import / local linking / moved-library path repair
+13:34:51.136 COMMAND: EXPORT FOOTPRINT CHOICES
+13:34:51.138 SCHEMATIC: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+13:34:51.138 SCOPE: script state only; later preview/ECO execution is not captured.
+13:35:10.704 LAST STAGE: export selected symbols
+13:35:10.704 RESULT: EXPORT_FOOTPRINT_CHOICES
