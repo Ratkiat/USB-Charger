@@ -1,0 +1,95 @@
+LOCAL COMPONENT EXPORT v0.5
+START: 2026-11-30 14:58:24.022
+14:58:24.022 ENTRY: Run Script wrapper reached; before export function
+14:58:24.023 ENTRY: export function body reached
+14:58:24.023 PREFLIGHT: check PCBServer and Client
+14:58:24.023 PREFLIGHT: GetWorkspace
+14:58:24.023 PREFLIGHT: focused document
+14:58:24.023 PREFLIGHT: focused document path
+14:58:24.023 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+14:58:24.024 PREFLIGHT: read active schematic
+14:58:24.026 PREFLIGHT: read source view
+14:58:24.026 PREFLIGHT: find owning project
+14:58:24.026 PREFLIGHT: project and export controls ready
+14:58:24.027 PREFLIGHT: initialize selection
+14:58:24.027 STAGE: choose export options
+14:58:27.943 STAGE: read selected footprint sources
+14:58:27.948 STAGE: resolve all schematic footprint choices
+14:58:27.952 RESOLVE FOOTPRINT CHOICE: C? -> FP-1206-L_3_2_0_2-W_1_6_0-IPC_B
+14:58:27.954 Donor: C?
+Source: Altium Content Vault
+Donor library identifier: Altium Content Vault
+Donor item: CMP-04427-002211-1
+Model library lookup: 
+
+14:58:27.959 CHOICE CACHE: prefer exact revisions; allow unambiguous incomplete metadata with warnings; work folder: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958
+14:58:32.671 CACHED FOOTPRINT CHOICE: FP-1206-L_3_2_0_2-W_1_6_0-IPC_B <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-0.PcbLib
+14:58:32.673 RESOLVE FOOTPRINT CHOICE: C? -> FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+14:58:32.674 REUSE EXACT CACHED REVISION: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-1.PcbLib
+14:58:33.055 RESOLVE FOOTPRINT CHOICE: C? -> FP-1206-L_3_2_0_2-W_1_6_0-MFG
+14:58:33.057 REUSE EXACT CACHED REVISION: FP-1206-L_3_2_0_2-W_1_6_0-MFG <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-2.PcbLib
+14:58:33.408 RESOLVE FOOTPRINT CHOICE: C? -> FP-1206-L_3_2_0_2-W_1_6_0-IPC_A
+14:58:33.410 REUSE EXACT CACHED REVISION: FP-1206-L_3_2_0_2-W_1_6_0-IPC_A <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-3.PcbLib
+14:58:33.802 STAGE: read existing project library
+14:58:34.282 EXPORT PLAN:
+Selection: Sheet2.SchDoc
+Source: selected schematic footprint choices; no PCB required.
+
+ADD  FP-1206-L_3_2_0_2-W_1_6_0-IPC_B  <- C? (schematic choice)
+ADD  FP-1206-L_3_2_0_2-W_1_6_0-IPC_C  <- C? (schematic choice)
+ADD  FP-1206-L_3_2_0_2-W_1_6_0-MFG  <- C? (schematic choice)
+ADD  FP-1206-L_3_2_0_2-W_1_6_0-IPC_A  <- C? (schematic choice)
+All existing schematic footprint choices are included; the active choice is kept.
+
+14:58:34.289 LOCAL COMPONENT EXPORT v0.5
+14:58:34.290 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+14:58:34.290 LINK SELECTED SCHEMATIC SYMBOLS: 0
+14:58:34.290 SOURCE: schematic model libraries/cache; no PCB is read or updated.
+14:58:34.290 PROJECT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Diode INC USB Charger.PrjPcb
+14:58:34.291 TARGET: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:58:34.291 ADD: FP-1206-L_3_2_0_2-W_1_6_0-IPC_B <- C? (schematic choice)
+14:58:34.292 PCB INSTANCE: 
+14:58:34.292 ADD: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C <- C? (schematic choice)
+14:58:34.292 PCB INSTANCE: 
+14:58:34.293 ADD: FP-1206-L_3_2_0_2-W_1_6_0-MFG <- C? (schematic choice)
+14:58:34.293 PCB INSTANCE: 
+14:58:34.294 ADD: FP-1206-L_3_2_0_2-W_1_6_0-IPC_A <- C? (schematic choice)
+14:58:34.294 PCB INSTANCE: 
+14:58:34.295 STAGE: stage schematic footprint sources
+14:58:35.497 STAGED FOOTPRINT CHOICE: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-1.PcbLib
+14:58:35.992 STAGED FOOTPRINT CHOICE: FP-1206-L_3_2_0_2-W_1_6_0-MFG <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-2.PcbLib
+14:58:36.523 STAGED FOOTPRINT CHOICE: FP-1206-L_3_2_0_2-W_1_6_0-IPC_A <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-3.PcbLib
+14:58:36.888 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-3.PcbLib
+14:58:37.176 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-2.PcbLib
+14:58:37.459 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-1.PcbLib
+14:58:37.668 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_145827_958\choice-0.PcbLib
+14:58:37.841 STAGE: clear Workspace links in the temporary library (choose Yes)
+14:58:39.295 STAGE: merge selected footprints into a working library
+14:58:40.195 MERGED: FP-1206-L_3_2_0_2-W_1_6_0-IPC_B
+14:58:40.419 MERGED: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+14:58:40.637 MERGED: FP-1206-L_3_2_0_2-W_1_6_0-MFG
+14:58:40.844 MERGED: FP-1206-L_3_2_0_2-W_1_6_0-IPC_A
+14:58:41.013 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:41.321 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:41.322 STAGE: verify saved library
+14:58:41.850 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:42.078 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:42.078 STAGE: publish verified project library
+14:58:42.085 BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib.FootprintExport-20261130_145834_289.bak
+14:58:42.086 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:58:42.314 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:58:42.320 RESULT: PUBLISHED
+14:58:42.321 CLEANUP: restore source view and release PCB/library references
+14:58:42.322 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289.PcbDoc
+14:58:42.322 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289.PcbLib
+14:58:42.323 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289.PcbLib
+14:58:42.617 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289.PcbLib
+14:58:42.619 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289.PcbLib
+14:58:42.619 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:42.621 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_145834_289-merged.PcbLib
+14:58:42.621 CLEANUP: open published project library
+14:58:43.397 CLEANUP: free selection lists
+14:58:43.406 CLEANUP COMPLETE
+14:58:43.406 RESULT DIALOG: opening
+14:58:45.185 RESULT DIALOG: closed
+14:58:45.186 EXPORT PROCEDURE: return

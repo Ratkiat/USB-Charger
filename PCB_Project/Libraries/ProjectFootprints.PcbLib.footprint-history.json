@@ -1,0 +1,95 @@
+{
+    "Footprints":  [
+                       {
+                           "Name":  "APK43070QDKZW13FA01",
+                           "Hash":  "3791AB58E8611E5E60FCE174BE92E0F0865C12A86AAA7F3D49C33AFC3783D481",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC1608X90X35LL15T15",
+                           "Hash":  "148316F0519FCA03FA0CA62E88094B8A9C5411F4FC202DA841EC6782E6CDE4E0",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC1608X90X35ML15T15",
+                           "Hash":  "A6738E5A9B596FCD3B056D588A333C93D744A115559A4E6A5F0BCBD89B916A91",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC1608X90X35NL15T15",
+                           "Hash":  "58AB5372E5FBF09898BB445CBCC8E1F6148130EEF2109DE7A45FEB203C9DADDE",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC2013X94X50LL20T25",
+                           "Hash":  "9F5DFE36D3026A9F30A5F52052C5C18D5C536FE26C5181860FC97E5594B2305A",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC2013X94X50ML20T25",
+                           "Hash":  "3539D985E743D9BE5EAACD908238A7C5DE5B7395D04A69B45DCF0CD0F1EAFDD7",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "CAPC2013X94X50NL20T25",
+                           "Hash":  "BF10025CD84BDFC2C52EA1E14E1D958EE2453BAC61FC21FBAA69456E1D1D465C",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-1206-L_3_2_0_2-W_1_6_0-IPC_A",
+                           "Hash":  "430A8D6F6E42D605A0FE5A5CAC50ACD51AE26240A9F1D8874723005210D2A979",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-1206-L_3_2_0_2-W_1_6_0-IPC_B",
+                           "Hash":  "110E902EEAF216B10847E3C58E18B2F23225D4A8EE1F976363DA5152A5266BCF",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-1206-L_3_2_0_2-W_1_6_0-IPC_C",
+                           "Hash":  "4F62FFBDC18BDDCFEBB51BDA87BED468035200E6B319945F126111999FC2ED57",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-1206-L_3_2_0_2-W_1_6_0-MFG",
+                           "Hash":  "AC1886CD1845F2F5A87D3199052A660639F46093612447AADE3E1E85A03BCA29",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-MCT0603-IPC_A",
+                           "Hash":  "1F30B3D5DF1D5A3835AD1A8FAED00FF0642DF52D984480E23887099962CF81F8",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-MCT0603-IPC_B",
+                           "Hash":  "CC1BF39B2865666E49487CC77FB2F4553B1FC334367C130B03F82233F890B761",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-MCT0603-IPC_C",
+                           "Hash":  "2C1509746484C10A95FFF547DA1C02BA971F845CBCD6B3846DFFC2956F633CEF",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-MCT0603-MFG",
+                           "Hash":  "83C0BBC07B888D5E15709DB019B5BEF4F95974E97D88B1A8F9FCE1E431BA757C",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-PowerDI3333-8-MFG",
+                           "Hash":  "05A219A564ED3650841026F2A201BA730669458F420411D1DA386F4FF8D0ED72",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "FP-X1-DFN1006-2-MFG",
+                           "Hash":  "076C14667E62DE225CA8055A81E66BB3C000BDB47DC8A3DC300C141D605FD2E8",
+                           "Changed":  "2026-11-30 15:00:11"
+                       },
+                       {
+                           "Name":  "ONSC-SOD-323-2-477-02_V",
+                           "Hash":  "6A67B4BD1530DA3D6BA86E6452130C26CFD9079C3EDF624ECBC9BFE87861F831",
+                           "Changed":  "2026-11-30 14:35:52"
+                       }
+                   ],
+    "Format":  1
+}

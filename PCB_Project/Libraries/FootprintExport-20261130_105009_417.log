@@ -1,0 +1,155 @@
+LOCAL COMPONENT EXPORT v0.5
+START: 2026-11-30 10:49:59.824
+10:49:59.825 ENTRY: Run Script wrapper reached; before export function
+10:49:59.825 ENTRY: export function body reached
+10:49:59.825 PREFLIGHT: check PCBServer and Client
+10:49:59.826 PREFLIGHT: GetWorkspace
+10:49:59.826 PREFLIGHT: focused document
+10:49:59.826 PREFLIGHT: focused document path
+10:49:59.826 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+10:49:59.827 PREFLIGHT: read active schematic
+10:49:59.827 PREFLIGHT: read source view
+10:49:59.828 PREFLIGHT: find owning project
+10:49:59.828 PREFLIGHT: project and export controls ready
+10:49:59.829 PREFLIGHT: initialize selection
+10:49:59.829 STAGE: choose export options
+10:50:03.370 STAGE: plan selected symbols
+10:50:03.383 SYMBOL PLAN ENTRY: D?; BZT52C3V0LP-7
+10:50:03.500 SYMBOL PLAN: 1 selected; 1 library entries
+10:50:03.500 STAGE: read selected footprint sources
+10:50:03.506 STAGE: resolve all schematic footprint choices
+10:50:03.509 RESOLVE FOOTPRINT CHOICE: D? -> FP-X1-DFN1006-2-MFG
+10:50:03.511 Donor: D?
+Source: Altium Content Vault
+Donor library identifier: Altium Content Vault
+Donor item: CMP-12792-000027-1
+Model library lookup: 
+
+10:50:03.514 CHOICE CACHE: prefer exact revisions; allow unambiguous incomplete metadata with warnings; work folder: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_105003_513
+10:50:09.014 CACHED FOOTPRINT CHOICE: FP-X1-DFN1006-2-MFG <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_105003_513\choice-0.PcbLib
+10:50:09.014 STAGE: read existing project library
+10:50:09.413 EXPORT PLAN:
+Selection: Sheet2.SchDoc
+Source: selected schematic footprint choices; no PCB required.
+
+ADD  FP-X1-DFN1006-2-MFG  <- D? (schematic choice)
+All existing schematic footprint choices are included; the active choice is kept.
+
+LINK 1 selected schematic symbol(s) to the local file.
+Component Workspace source and all footprint-choice Workspace links will be cleared.
+SKIP entries reuse the existing local footprint; pin maps and parameters are kept.
+
+Symbols -> ProjectSymbols.SchLib:
+BZT52C3V0LP-7
+
+Same-name symbols reuse the first selected instance; conflicting data stops export.
+
+10:50:09.418 LOCAL COMPONENT EXPORT v0.5
+10:50:09.418 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+10:50:09.418 LINK SELECTED SCHEMATIC SYMBOLS: 1
+10:50:09.418 SOURCE: schematic model libraries/cache; no PCB is read or updated.
+10:50:09.418 PROJECT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Diode INC USB Charger.PrjPcb
+10:50:09.418 TARGET: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:09.419 STAGE: snapshot schematic parameters
+PARAMETER SNAPSHOT: UID=WTQXUBSD; count=29
+COMMENT: BZT52C3V0LP-7
+DESCRIPTION: DIODE ZENER 3V 250MW 2DFN
+PARAMETER: Forward Voltage = 900mV
+PARAMETER: Number of Pins = 2
+PARAMETER: Max Operating Temperature = 150?C
+PARAMETER: Test Current = 5mA
+PARAMETER: Contact Plating = Gold
+PARAMETER: Lead Free = Lead Free
+PARAMETER: Zener Voltage = 3V
+PARAMETER: Min Operating Temperature = -65?C
+PARAMETER: Max Power Dissipation = 250mW
+PARAMETER: Voltage Tolerance = 6.67%
+PARAMETER: Element Configuration = Single
+PARAMETER: Termination = SMD/SMT
+PARAMETER: Power Rating = 250mW
+PARAMETER: Mount = Surface Mount
+PARAMETER: ESD Protection = No
+PARAMETER: Length = 1mm
+PARAMETER: REACH SVHC = No SVHC
+PARAMETER: Impedance = 95R
+PARAMETER: Height = 0.5mm
+PARAMETER: Weight = 3.5E-05oz
+PARAMETER: Case/Package = DFN
+PARAMETER: Package Quantity = 3000
+PARAMETER: Packaging = Tape and Reel
+PARAMETER: Tolerance = 7%
+PARAMETER: Width = 0.6mm
+PARAMETER: Power Dissipation = 250mW
+PARAMETER: Max Reverse Leakage Current = 10uA
+PARAMETER: Peak Reverse Current = 10uA
+PARAMETER: Zener Current = 10uA
+10:50:09.521 PARAMETER SNAPSHOTS SAVED: 29
+10:50:09.521 ADD: FP-X1-DFN1006-2-MFG <- D? (schematic choice)
+10:50:09.521 PCB INSTANCE: 
+10:50:09.521 STAGE: stage schematic footprint sources
+10:50:10.782 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_105003_513\choice-0.PcbLib
+10:50:10.913 STAGE: clear Workspace links in the temporary library (choose Yes)
+10:50:15.506 STAGE: merge selected footprints into a working library
+10:50:16.119 MERGED: FP-X1-DFN1006-2-MFG
+10:50:16.265 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:16.491 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:16.492 STAGE: verify saved library
+10:50:16.909 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:17.084 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:17.084 STAGE: publish verified project library
+10:50:17.090 BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib.FootprintExport-20261130_105009_417.bak
+10:50:17.090 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:17.269 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:17.275 RESULT: PUBLISHED
+10:50:17.275 STAGE: resolve published footprints for local linking
+10:50:17.276 STALE FOOTPRINT INDEX: FP-X1-DFN1006-2-MFG in C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:17.287 VERIFIED LOCAL FOOTPRINT SOURCE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints-20261130_105017_276.PcbLib
+10:50:17.287 STAGE: export selected symbols
+10:50:17.289 SYMBOL STAGE: open staged schematic library
+10:50:17.851 SYMBOL COPY: BZT52C3V0LP-7
+10:50:18.338 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:18.545 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:18.545 SYMBOL STAGE: verify saved library
+10:50:19.394 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:19.649 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:19.653 SYMBOL BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib.LocalComponents-20261130_105017_287.bak
+10:50:19.654 SYMBOL RESULT: PUBLISHED C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib
+10:50:19.654 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:19.655 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_105017_287.SchLib
+10:50:19.656 STAGE: verify local library before linking schematic symbols
+10:50:20.056 STAGE: link selected schematic symbols to local footprints
+10:50:20.060 LINK LOCAL: D?; UID=WTQXUBSD; footprint=FP-X1-DFN1006-2-MFG
+10:50:20.060 PREVIOUS COMPONENT WORKSPACE: vault=B7D15EC3-160A-466F-A46C-7801FE6295A7; item=B4A66217-35CA-4F8E-BB8B-BE353FCACC80; revision=2F00E39A-EA54-4290-970E-DECB5216A432
+10:50:20.060 PREVIOUS FOOTPRINT:
+Footprint: FP-X1-DFN1006-2-MFG
+Current: 1  UseComponentLibrary: 1
+Integrated: 0  Locked: 1
+Database link locked: 1
+Pin map: (2:2),(1:1)
+Model type: PCBLIB
+Data-file link count: 0
+Model Vault GUID: B7D15EC3-160A-466F-A46C-7801FE6295A7
+Model Item GUID: C17F48EF-C4FC-4589-9D13-E894D37AEE8A
+Model Revision GUID: C452C488-153C-4955-8259-249D9924CC3E
+
+10:50:20.279 PARAMETERS VERIFIED: UID=WTQXUBSD; count=29
+10:50:20.388 LOCAL LINK VERIFIED: WTQXUBSD -> C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints-20261130_105017_276.PcbLib
+10:50:20.498 RESULT: LOCAL LINKS VERIFIED on 1 schematic symbols
+10:50:20.498 STAGE: link selected local symbols
+10:50:20.825 SYMBOL LINK: UID=WTQXUBSD; BZT52C3V0LP-7
+10:50:20.968 CLEANUP: restore source view and release PCB/library references
+10:50:20.969 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:21.138 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:50:21.138 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417.PcbDoc
+10:50:21.139 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417.PcbLib
+10:50:21.140 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417.PcbLib
+10:50:21.370 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417.PcbLib
+10:50:21.371 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417.PcbLib
+10:50:21.371 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:21.373 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_105009_417-merged.PcbLib
+10:50:21.373 CLEANUP: open published project library
+10:50:22.229 CLEANUP: free selection lists
+10:50:22.237 CLEANUP COMPLETE
+10:50:22.238 RESULT DIALOG: opening
+10:50:24.212 RESULT DIALOG: closed
+10:50:24.213 EXPORT PROCEDURE: return

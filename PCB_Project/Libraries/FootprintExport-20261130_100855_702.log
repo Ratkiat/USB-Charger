@@ -1,0 +1,199 @@
+LOCAL COMPONENT EXPORT v0.5
+START: 2026-11-30 10:08:46.126
+10:08:46.127 ENTRY: Run Script wrapper reached; before export function
+10:08:46.127 ENTRY: export function body reached
+10:08:46.127 PREFLIGHT: check PCBServer and Client
+10:08:46.127 PREFLIGHT: GetWorkspace
+10:08:46.127 PREFLIGHT: focused document
+10:08:46.128 PREFLIGHT: focused document path
+10:08:46.128 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+10:08:46.128 PREFLIGHT: read active schematic
+10:08:46.130 PREFLIGHT: read source view
+10:08:46.130 PREFLIGHT: find owning project
+10:08:46.130 PREFLIGHT: project and export controls ready
+10:08:46.131 PREFLIGHT: initialize selection
+10:08:46.131 STAGE: choose export options
+10:08:49.818 STAGE: plan selected symbols
+10:08:49.830 SYMBOL PLAN ENTRY: Q?; DMT6010LFG-7
+10:08:49.917 SYMBOL PLAN ENTRY: D?; BAS20HT1G
+10:08:49.974 SYMBOL PLAN: 2 selected; 2 library entries
+10:08:49.974 STAGE: read selected footprint sources
+10:08:49.982 STAGE: resolve all schematic footprint choices
+10:08:49.986 RESOLVE FOOTPRINT CHOICE: Q? -> FP-PowerDI3333-8-MFG
+10:08:49.986 Donor: Q?
+Source: Altium Content Vault
+Donor library identifier: Altium Content Vault
+Donor item: CMP-12801-000078-1
+Model library lookup: 
+
+10:08:49.991 CHOICE CACHE: prefer exact revisions; allow unambiguous incomplete metadata with warnings; work folder: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990
+10:08:54.327 CHOICE CACHE WARNING: ONSC-SOD-323-2-477-02_V: cache GUID metadata is incomplete; revision could not be verified. Source: C:\ProgramData\Altium\Altium Designer {E6720568-96A1-41AB-9684-647EC16D56CA}\VaultsFileCache\06800C6BAACC117072BA12433A2238F7\Released\ONSC-SOD-323-2-477-02_V.PcbLib
+10:08:54.966 CACHED FOOTPRINT CHOICE: FP-PowerDI3333-8-MFG <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990\choice-0.PcbLib
+10:08:54.967 RESOLVE FOOTPRINT CHOICE: D? -> ONSC-SOD-323-2-477-02_V
+10:08:54.969 REUSE EXACT CACHED REVISION: ONSC-SOD-323-2-477-02_V <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990\choice-1.PcbLib
+10:08:55.308 STAGE: read existing project library
+10:08:55.695 EXPORT PLAN:
+Selection: Sheet2.SchDoc
+Source: selected schematic footprint choices; no PCB required.
+
+REPLACE  FP-PowerDI3333-8-MFG  <- Q? (schematic choice)
+REPLACE  ONSC-SOD-323-2-477-02_V  <- D? (schematic choice)
+All existing schematic footprint choices are included; the active choice is kept.
+
+LINK 2 selected schematic symbol(s) to the local file.
+Component Workspace source and all footprint-choice Workspace links will be cleared.
+SKIP entries reuse the existing local footprint; pin maps and parameters are kept.
+
+Symbols -> ProjectSymbols.SchLib:
+DMT6010LFG-7
+BAS20HT1G
+
+Same-name symbols reuse the first selected instance; conflicting data stops export.
+
+10:08:55.703 LOCAL COMPONENT EXPORT v0.5
+10:08:55.703 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+10:08:55.703 LINK SELECTED SCHEMATIC SYMBOLS: 1
+10:08:55.705 SOURCE: schematic model libraries/cache; no PCB is read or updated.
+10:08:55.705 PROJECT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Diode INC USB Charger.PrjPcb
+10:08:55.705 TARGET: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:08:55.705 STAGE: snapshot schematic parameters
+PARAMETER SNAPSHOT: UID=RWGWPMWU; count=22
+COMMENT: DMT6010LFG-7
+DESCRIPTION: MOSFET N-CH 60V 13A POWERDI
+PARAMETER: Fall Time = 9.7ns
+PARAMETER: Mount = Surface Mount
+PARAMETER: Turn-On Delay Time = 5.7ns
+PARAMETER: Packaging = Tape and Reel
+PARAMETER: Drain to Source Voltage (Vdss) = 60V
+PARAMETER: Drain to Source Breakdown Voltage = 60V
+PARAMETER: Capacitance = 2.09E-09F
+PARAMETER: Package Quantity = 2000
+PARAMETER: Continuous Drain Current (ID) = 30A
+PARAMETER: Max Operating Temperature = 150?C
+PARAMETER: Element Configuration = Single
+PARAMETER: Rise Time = 4.3ns
+PARAMETER: Number of Pins = 8
+PARAMETER: Max Power Dissipation = 2.2W
+PARAMETER: Rds On Max = 7.5mR
+PARAMETER: Drain to Source Resistance = 7.8mR
+PARAMETER: Input Capacitance = 2.09nF
+PARAMETER: Weight = 0.00254oz
+PARAMETER: Min Operating Temperature = -55?C
+PARAMETER: Gate to Source Voltage (Vgs) = 20V
+PARAMETER: Turn-Off Delay Time = 23.4ns
+PARAMETER: Number of Channels = 1
+PARAMETER SNAPSHOT: UID=QMQTNPOA; count=18
+COMMENT: BAS20HT1G
+DESCRIPTION: High Voltage Switching Diode, 2-Pin SOD-323, Pb-Free, Tape and Reel
+PARAMETER: Packing = Tape and Reel
+PARAMETER: RoHS = TRUE
+PARAMETER: Manufacturer = On Semiconductor
+PARAMETER: DatasheetVersion = Rev. 6
+PARAMETER: Mounting Technology = Surface Mount
+PARAMETER: PartNumber = BAS20HT1G
+PARAMETER: ComponentLink2URL = http://www.onsemi.com/pub_link/Collateral/BAS20HT1-D.PDF
+PARAMETER: PackageReference = SOD-323-2-477-02
+PARAMETER: ComponentLink3URL = http://www.onsemi.com/pub_link/Collateral/477-02.PDF.1
+PARAMETER: trr Max (ns) = 50
+PARAMETER: IF Max (A) = 0.2
+PARAMETER: PackageVersion = Rev. H, 03/2007
+PARAMETER: Configuration = Single
+PARAMETER: PackageDescription = 2-Pin SOD, Body 1.7 x 1.25 mm
+PARAMETER: ComponentLink1Description = Manufacturer URL
+PARAMETER: ComponentLink3Description = Package Specification
+PARAMETER: ComponentLink1URL = http://www.onsemi.com/
+PARAMETER: ComponentLink2Description = Datasheet
+10:08:55.810 PARAMETER SNAPSHOTS SAVED: 40
+10:08:55.810 REPLACE: FP-PowerDI3333-8-MFG <- Q? (schematic choice)
+10:08:55.811 PCB INSTANCE: 
+10:08:55.811 REPLACE: ONSC-SOD-323-2-477-02_V <- D? (schematic choice)
+10:08:55.811 PCB INSTANCE: 
+10:08:55.811 STAGE: stage schematic footprint sources
+10:08:56.872 STAGED FOOTPRINT CHOICE: ONSC-SOD-323-2-477-02_V <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990\choice-1.PcbLib
+10:08:57.144 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990\choice-1.PcbLib
+10:08:57.300 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_100849_990\choice-0.PcbLib
+10:08:57.433 STAGE: clear Workspace links in the temporary library (choose Yes)
+10:08:58.886 STAGE: merge selected footprints into a working library
+10:08:59.526 MERGED: FP-PowerDI3333-8-MFG
+10:08:59.645 MERGED: ONSC-SOD-323-2-477-02_V
+10:08:59.777 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:00.128 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:00.129 STAGE: verify saved library
+10:09:00.533 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:00.679 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:00.679 STAGE: publish verified project library
+10:09:00.685 BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib.FootprintExport-20261130_100855_702.bak
+10:09:00.685 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:00.840 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:00.845 RESULT: PUBLISHED
+10:09:00.845 STAGE: resolve published footprints for local linking
+10:09:00.846 STALE FOOTPRINT INDEX: FP-PowerDI3333-8-MFG in C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:00.846 STALE FOOTPRINT INDEX: ONSC-SOD-323-2-477-02_V in C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:00.857 VERIFIED LOCAL FOOTPRINT SOURCE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints-20261130_100900_847.PcbLib
+10:09:00.858 STAGE: export selected symbols
+10:09:00.859 SYMBOL STAGE: open staged schematic library
+10:09:01.265 SYMBOL COPY: DMT6010LFG-7
+10:09:01.553 SYMBOL COPY: BAS20HT1G
+10:09:01.856 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.062 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.062 SYMBOL STAGE: verify saved library
+10:09:02.738 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.938 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.940 SYMBOL BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib.LocalComponents-20261130_100900_858.bak
+10:09:02.941 SYMBOL RESULT: PUBLISHED C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib
+10:09:02.941 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.943 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LocalComponents-20261130_100900_858.SchLib
+10:09:02.943 STAGE: verify local library before linking schematic symbols
+10:09:03.334 STAGE: link selected schematic symbols to local footprints
+10:09:03.341 LINK LOCAL: Q?; UID=RWGWPMWU; footprint=FP-PowerDI3333-8-MFG
+10:09:03.341 PREVIOUS COMPONENT WORKSPACE: vault=B7D15EC3-160A-466F-A46C-7801FE6295A7; item=7C13B970-98DD-45A3-9C34-BEC3C4BD9D0E; revision=4BCFAFD6-EF7D-4F8D-A58B-4D75FC9DA21C
+10:09:03.341 PREVIOUS FOOTPRINT:
+Footprint: FP-PowerDI3333-8-MFG
+Current: 1  UseComponentLibrary: 1
+Integrated: 0  Locked: 1
+Database link locked: 1
+Pin map: (4:4),(2:2),(5-6-7-8:5-6-7-8),(1:1),(3:3)
+Model type: PCBLIB
+Data-file link count: 0
+Model Vault GUID: B7D15EC3-160A-466F-A46C-7801FE6295A7
+Model Item GUID: 5FB8D210-8DE5-4FC6-8827-37D86CDC35F7
+Model Revision GUID: 53719185-313A-4008-BA1E-02FF3E0FFEE8
+
+10:09:03.469 PARAMETERS VERIFIED: UID=RWGWPMWU; count=22
+10:09:03.532 LOCAL LINK VERIFIED: RWGWPMWU -> C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints-20261130_100900_847.PcbLib
+10:09:03.532 LINK LOCAL: D?; UID=QMQTNPOA; footprint=ONSC-SOD-323-2-477-02_V
+10:09:03.532 PREVIOUS COMPONENT WORKSPACE: vault=B7D15EC3-160A-466F-A46C-7801FE6295A7; item=C8EC93FC-85EC-4D2C-BC01-599550174D73; revision=0D35DCA8-5854-416C-A75D-F5FF91CDCE3D
+10:09:03.532 PREVIOUS FOOTPRINT:
+Footprint: ONSC-SOD-323-2-477-02_V
+Current: 1  UseComponentLibrary: 1
+Integrated: 0  Locked: 1
+Database link locked: 1
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 0
+Model Vault GUID: B7D15EC3-160A-466F-A46C-7801FE6295A7
+Model Item GUID: 066F13AF-F921-4157-B5F1-8BFB88D34D8C
+Model Revision GUID: 756AD892-074B-42FF-9E5F-6E611E69625B
+
+10:09:03.621 PARAMETERS VERIFIED: UID=QMQTNPOA; count=18
+10:09:03.664 LOCAL LINK VERIFIED: QMQTNPOA -> C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints-20261130_100900_847.PcbLib
+10:09:03.773 RESULT: LOCAL LINKS VERIFIED on 2 schematic symbols
+10:09:03.773 STAGE: link selected local symbols
+10:09:04.029 SYMBOL LINK: UID=RWGWPMWU; DMT6010LFG-7
+10:09:04.123 SYMBOL LINK: UID=QMQTNPOA; BAS20HT1G
+10:09:04.273 CLEANUP: restore source view and release PCB/library references
+10:09:04.274 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:04.426 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+10:09:04.426 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702.PcbDoc
+10:09:04.427 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702.PcbLib
+10:09:04.428 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702.PcbLib
+10:09:04.633 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702.PcbLib
+10:09:04.634 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702.PcbLib
+10:09:04.634 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:04.635 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_100855_702-merged.PcbLib
+10:09:04.635 CLEANUP: open published project library
+10:09:05.461 CLEANUP: free selection lists
+10:09:05.470 CLEANUP COMPLETE
+10:09:05.471 RESULT DIALOG: opening
+10:09:07.289 RESULT DIALOG: closed
+10:09:07.290 EXPORT PROCEDURE: return

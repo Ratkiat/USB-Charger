@@ -1,0 +1,90 @@
+LOCAL COMPONENT EXPORT v0.5
+START: 2026-11-30 14:48:53.421
+14:48:53.421 ENTRY: Run Script wrapper reached; before export function
+14:48:53.422 ENTRY: export function body reached
+14:48:53.422 PREFLIGHT: check PCBServer and Client
+14:48:53.422 PREFLIGHT: GetWorkspace
+14:48:53.422 PREFLIGHT: focused document
+14:48:53.422 PREFLIGHT: focused document path
+14:48:53.422 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+14:48:53.423 PREFLIGHT: read active schematic
+14:48:53.424 PREFLIGHT: read source view
+14:48:53.424 PREFLIGHT: find owning project
+14:48:53.424 PREFLIGHT: project and export controls ready
+14:48:53.425 PREFLIGHT: initialize selection
+14:48:53.425 STAGE: choose export options
+14:48:55.106 STAGE: read selected footprint sources
+14:48:55.111 STAGE: resolve all schematic footprint choices
+14:48:55.115 RESOLVE FOOTPRINT CHOICE: C? -> CAPC2013X94X50NL20T25
+14:48:55.115 Donor: C?
+Source: Altium Content Vault
+Donor library identifier: Altium Content Vault
+Donor item: CMP-2007-04125-1
+Model library lookup: 
+
+14:48:55.120 CHOICE CACHE: prefer exact revisions; allow unambiguous incomplete metadata with warnings; work folder: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119
+14:48:59.724 CHOICE CACHE WARNING: CAPC2013X94X50NL20T25: cache GUID metadata is incomplete; revision could not be verified. Source: C:\ProgramData\Altium\Altium Designer {E6720568-96A1-41AB-9684-647EC16D56CA}\VaultsFileCache\48B534DC4D90671721DE080A537B70F4\Released\CAPC2013X94X50NL20T25.PcbLib
+14:48:59.725 CHOICE CACHE WARNING: CAPC2013X94X50ML20T25: cache GUID metadata is incomplete; revision could not be verified. Source: C:\ProgramData\Altium\Altium Designer {E6720568-96A1-41AB-9684-647EC16D56CA}\VaultsFileCache\8A044D91A0087769C41A100C826842BA\Released\CAPC2013X94X50ML20T25.PcbLib
+14:48:59.725 CHOICE CACHE WARNING: CAPC2013X94X50LL20T25: cache GUID metadata is incomplete; revision could not be verified. Source: C:\ProgramData\Altium\Altium Designer {E6720568-96A1-41AB-9684-647EC16D56CA}\VaultsFileCache\331678DC42FBAE8AA225903B1E29A255\Released\CAPC2013X94X50LL20T25.PcbLib
+14:49:00.082 CACHED FOOTPRINT CHOICE: CAPC2013X94X50NL20T25 <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-0.PcbLib
+14:49:00.084 RESOLVE FOOTPRINT CHOICE: C? -> CAPC2013X94X50ML20T25
+14:49:00.085 REUSE EXACT CACHED REVISION: CAPC2013X94X50ML20T25 <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-1.PcbLib
+14:49:00.440 RESOLVE FOOTPRINT CHOICE: C? -> CAPC2013X94X50LL20T25
+14:49:00.441 REUSE EXACT CACHED REVISION: CAPC2013X94X50LL20T25 <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-2.PcbLib
+14:49:00.794 STAGE: read existing project library
+14:49:01.312 EXPORT PLAN:
+Selection: Sheet2.SchDoc
+Source: selected schematic footprint choices; no PCB required.
+
+ADD  CAPC2013X94X50NL20T25  <- C? (schematic choice)
+ADD  CAPC2013X94X50ML20T25  <- C? (schematic choice)
+ADD  CAPC2013X94X50LL20T25  <- C? (schematic choice)
+All existing schematic footprint choices are included; the active choice is kept.
+
+14:49:01.318 LOCAL COMPONENT EXPORT v0.5
+14:49:01.318 SELECTION: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+14:49:01.319 LINK SELECTED SCHEMATIC SYMBOLS: 0
+14:49:01.319 SOURCE: schematic model libraries/cache; no PCB is read or updated.
+14:49:01.319 PROJECT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Diode INC USB Charger.PrjPcb
+14:49:01.319 TARGET: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:49:01.320 ADD: CAPC2013X94X50NL20T25 <- C? (schematic choice)
+14:49:01.320 PCB INSTANCE: 
+14:49:01.320 ADD: CAPC2013X94X50ML20T25 <- C? (schematic choice)
+14:49:01.321 PCB INSTANCE: 
+14:49:01.321 ADD: CAPC2013X94X50LL20T25 <- C? (schematic choice)
+14:49:01.321 PCB INSTANCE: 
+14:49:01.321 STAGE: stage schematic footprint sources
+14:49:02.520 STAGED FOOTPRINT CHOICE: CAPC2013X94X50ML20T25 <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-1.PcbLib
+14:49:03.026 STAGED FOOTPRINT CHOICE: CAPC2013X94X50LL20T25 <- C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-2.PcbLib
+14:49:03.441 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-2.PcbLib
+14:49:03.738 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-1.PcbLib
+14:49:03.951 SOURCE LIBRARY CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\FootprintLink-import-20261130_144855_119\choice-0.PcbLib
+14:49:04.100 STAGE: clear Workspace links in the temporary library (choose Yes)
+14:49:06.198 STAGE: merge selected footprints into a working library
+14:49:07.102 MERGED: CAPC2013X94X50NL20T25
+14:49:07.346 MERGED: CAPC2013X94X50ML20T25
+14:49:07.600 MERGED: CAPC2013X94X50LL20T25
+14:49:07.779 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:08.103 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:08.104 STAGE: verify saved library
+14:49:08.611 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:08.844 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:08.844 STAGE: publish verified project library
+14:49:08.852 BACKUP: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib.FootprintExport-20261130_144901_317.bak
+14:49:08.852 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:49:09.079 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+14:49:09.085 RESULT: PUBLISHED
+14:49:09.086 CLEANUP: restore source view and release PCB/library references
+14:49:09.087 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317.PcbDoc
+14:49:09.088 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317.PcbLib
+14:49:09.089 CLOSE DOCUMENT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317.PcbLib
+14:49:09.388 DOCUMENT CLOSED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317.PcbLib
+14:49:09.390 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317.PcbLib
+14:49:09.390 CLEANUP FILE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:09.392 TEMPORARY FILE DELETED: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\FootprintExport-20261130_144901_317-merged.PcbLib
+14:49:09.392 CLEANUP: open published project library
+14:49:10.175 CLEANUP: free selection lists
+14:49:10.184 CLEANUP COMPLETE
+14:49:10.185 RESULT DIALOG: opening
+14:49:11.741 RESULT DIALOG: closed
+14:49:11.742 EXPORT PROCEDURE: return

@@ -1,0 +1,5 @@
+Change Component Footprint: Designator=NTC1 Old Footprint=FP-NCU18-0_15-IPC_B New Footprint=FP-NCU18-0_15-IPC_C
+Add Component: Footprint Not Found XFL5030472MEC
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Add Class Member: Failed to add class member : Component L1 UP3B-4R7-R

@@ -1,0 +1,7 @@
+Change Component Footprint: Designator=FB1 Old Footprint=FP-BLM31-0_2-t1_1-MFG New Footprint=FP-BLM31-0_2-t1_1-IPC_C
+Change Component Footprint: Designator=FB2 Old Footprint=FP-BLM31-0_2-t1_1-MFG New Footprint=FP-BLM31-0_2-t1_1-IPC_C
+Change Component Footprint: Designator=FB3 Old Footprint=FP-BLM31-0_2-t1_1-MFG New Footprint=FP-BLM31-0_2-t1_1-IPC_C
+Add Component: Footprint Not Found XFL5030472MEC
+Add Pin To Net: Unknown Pin: Pin L1-1
+Add Pin To Net: Unknown Pin: Pin L1-2
+Add Class Member: Failed to add class member : Component L1 UP3B-4R7-R

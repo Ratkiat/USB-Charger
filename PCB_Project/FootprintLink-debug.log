@@ -1,6 +1,209 @@
-13:34:51.136 Footprint Link v0.21 - ZIP import / local linking / moved-library path repair
-13:34:51.136 COMMAND: EXPORT FOOTPRINT CHOICES
-13:34:51.138 SCHEMATIC: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
-13:34:51.138 SCOPE: script state only; later preview/ECO execution is not captured.
-13:35:10.704 LAST STAGE: export selected symbols
-13:35:10.704 RESULT: EXPORT_FOOTPRINT_CHOICES
+15:07:23.348 Footprint Link v0.21 - ZIP import / local linking / moved-library path repair
+15:07:23.348 COMMAND: LinkLocalComponents
+15:07:23.349 SCHEMATIC: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Sheet2.SchDoc
+15:07:23.349 SCOPE: script state only; later preview/ECO execution is not captured.
+15:07:23.351 OWNING PCB PROJECT: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Diode INC USB Charger.PrjPcb
+15:07:23.355 REUSE OPEN LIBRARY: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib
+15:07:25.487 OPEN TEMPORARY LIBRARY (not in project tree): C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+15:07:29.723 LIBRARY FOOTPRINT COUNT: 18
+15:07:54.899 PICKER CHECKED COUNT: 1
+15:07:54.900 PICKER FOCUS: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:54.901 SELECTED FOOTPRINT COUNT: 1
+FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+
+15:07:54.902 PICKER REQUESTED CURRENT: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.324 PIN READ UNAVAILABLE: C10; UID=EYDUVLNO; partial pin list:
+1=1
+2=2
+
+15:07:56.327 WARNING: manual pin mapping required for C10 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.328 PIN READ UNAVAILABLE: C9; UID=YFDBVQSQ; partial pin list:
+1=1
+2=2
+
+15:07:56.329 WARNING: manual pin mapping required for C9 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.330 PIN READ UNAVAILABLE: C16; UID=AAXITFHQ; partial pin list:
+1=1
+2=2
+
+15:07:56.332 WARNING: manual pin mapping required for C16 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.333 PIN READ UNAVAILABLE: C17; UID=OEBRZTZE; partial pin list:
+1=1
+2=2
+
+15:07:56.334 WARNING: manual pin mapping required for C17 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.335 PIN READ UNAVAILABLE: C1; UID=JKRLBMRB; partial pin list:
+1=1
+2=2
+
+15:07:56.336 WARNING: manual pin mapping required for C1 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.337 PIN READ UNAVAILABLE: C3; UID=VBBNRBHN; partial pin list:
+1=1
+2=2
+
+15:07:56.338 WARNING: manual pin mapping required for C3 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.339 PIN READ UNAVAILABLE: C4; UID=EOXBWPVN; partial pin list:
+1=1
+2=2
+
+15:07:56.342 WARNING: manual pin mapping required for C4 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.342 PIN READ UNAVAILABLE: C7; UID=PBMLDGNV; partial pin list:
+1=1
+2=2
+
+15:07:56.344 WARNING: manual pin mapping required for C7 / FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+15:07:56.344 FOOTPRINT LOOKUP: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib; resolved=
+15:07:56.352 FRESH FOOTPRINT SOURCE: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; copied from=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+15:07:56.360 FOOTPRINT LOOKUP: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; resolved=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+15:07:56.361 LINK PLAN: symbols=0; footprints=1; replace parameters=0; SchLib=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectSymbols.SchLib; PcbLib=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+15:07:56.955 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:56.971 LOCAL LINK: C10; UID=EYDUVLNO; symbol=; footprints=1
+15:07:57.135 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.142 LOCAL LINK: C9; UID=YFDBVQSQ; symbol=; footprints=1
+15:07:57.306 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.315 LOCAL LINK: C16; UID=AAXITFHQ; symbol=; footprints=1
+15:07:57.477 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.485 LOCAL LINK: C17; UID=OEBRZTZE; symbol=; footprints=1
+15:07:57.647 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.654 LOCAL LINK: C1; UID=JKRLBMRB; symbol=; footprints=1
+15:07:57.817 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.825 LOCAL LINK: C3; UID=VBBNRBHN; symbol=; footprints=1
+15:07:57.987 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:57.994 LOCAL LINK: C4; UID=EOXBWPVN; symbol=; footprints=1
+15:07:58.169 FOOTPRINT LINK CHECK: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C; expected library=C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib; planned map=
+Footprint: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Current: 0  UseComponentLibrary: 0
+Integrated: 1  Locked: 0
+Database link locked: 0
+Pin map: (1:1),(2:2)
+Model type: PCBLIB
+Data-file link count: 1
+Model Vault GUID: 
+Model Item GUID: 
+Model Revision GUID: 
+Link: FP-1206-L_3_2_0_2-W_1_6_0-IPC_C
+Location: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+Kind: PCBLIB
+Library identifier kind: 3
+Library identifier: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
+
+15:07:58.176 LOCAL LINK: C7; UID=PBMLDGNV; symbol=; footprints=1
+15:08:01.712 CLOSE TEMPORARY LIBRARY: C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\ProjectFootprints.PcbLib
+15:08:02.045 LAST STAGE: link local components
+15:08:02.046 RESULT: Updated 8 component(s). Save the schematic; use Undo to revert.
+Existing parameters, Comment and Description were kept.
+Some footprints need manual pin mapping. Check the component models before Update PCB.
+Local footprint links use this verified copy. Keep it with the project:
+C:\Users\rattakiat\OneDrive - Ampas Industries Co.,ltd\Documents\PROJECTS\PCB_Project\Libraries\LinkedFootprints-20261130_150756_345.PcbLib
